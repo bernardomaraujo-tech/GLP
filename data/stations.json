@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T20:40:22.465164+00:00",
+  "generatedAt": "2026-12-17T04:02:26.167369+00:00",
   "sourceSummary": "Dataset gerado automaticamente a partir de data/Postos.csv",
-  "dataUpdatedAt": "2026-12-16T19:20:00+00:00",
+  "dataUpdatedAt": "2026-12-17T04:00:00+00:00",
   "stats": {
-    "totalStations": 435,
-    "withCoordinates": 435,
-    "withPrice": 435
+    "totalStations": 431,
+    "withCoordinates": 431,
+    "withPrice": 431
   },
   "stations": [
     {
@@ -1981,23 +1981,6 @@
       "sourceKey": "AUCHAN|auchan torres vedras|rua antonio alves ferreira, no 2|2560-256|torres vedras"
     },
     {
-      "id": "prio-pa-amarante-petrofregim-amarante-4600-049",
-      "name": "PA Amarante - Petrofregim",
-      "brand": "PRIO",
-      "district": "Porto",
-      "municipality": "Amarante",
-      "locality": "Amarante",
-      "address": "Rua Antonio Carneiro nº. 251",
-      "postalCode": "4600-049",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.079,
-      "updatedAt": "2026-12-07T10:55:00+00:00",
-      "lat": 41.266052,
-      "lon": -8.070321,
-      "sourceKey": "PRIO|pa amarante - petrofregim|rua antonio carneiro no. 251|4600-049|amarante"
-    },
-    {
       "id": "generico-js-e-sf-penafiel-4560-800",
       "name": "js e sf",
       "brand": "GENÉRICO",
@@ -2162,27 +2145,10 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.086,
-      "updatedAt": "2026-12-14T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 40.65145,
       "lon": -8.61118,
       "sourceKey": "CEPSA|cepsa aveiro zi|rua joao francisco do casal, 122|3800-264|aveiro"
-    },
-    {
-      "id": "cepsa-cepsa-oliveira-de-azemeis-oliveira-de-azemeis-3720-268",
-      "name": "CEPSA  Oliveira de Azeméis",
-      "brand": "CEPSA",
-      "district": "Aveiro",
-      "municipality": "Oliveira de Azeméis",
-      "locality": "Oliveira de Azeméis",
-      "address": "Av. Francisco Tavares, nº 11",
-      "postalCode": "3720-268",
-      "zone": "Centro",
-      "fuel": "GPL Auto",
-      "price": 1.086,
-      "updatedAt": "2026-12-07T00:00:00+00:00",
-      "lat": 40.84614,
-      "lon": -8.4687,
-      "sourceKey": "CEPSA|cepsa oliveira de azemeis|av. francisco tavares, no 11|3720-268|oliveira de azemeis"
     },
     {
       "id": "cepsa-cepsa-cidreira-coimbra-3025-626",
@@ -2842,7 +2808,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.104,
-      "updatedAt": "2026-12-16T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 41.543404,
       "lon": -8.440024,
       "sourceKey": "MOEVE|cepsa orfaos - i (poente)|av. conego jorge peixoto coutinho- variante 14|4700-000|braga"
@@ -2859,7 +2825,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.104,
-      "updatedAt": "2026-12-16T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 41.59746,
       "lon": -8.428921,
       "sourceKey": "MOEVE|ilidio mota - palmeira 2|avenida cavado 268|4700-690|braga"
@@ -3046,7 +3012,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.109,
-      "updatedAt": "2026-12-16T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 40.167801,
       "lon": -8.456432,
       "sourceKey": "GALP|paralelo alternativo - comercio de combustiveis, lda|ic 2 km 183,4|3000-032|coimbra"
@@ -3590,7 +3556,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.119,
-      "updatedAt": "2026-12-16T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 40.35054,
       "lon": -8.5794,
       "sourceKey": "GALP|galp cantanhede - estacao das colinas|av. prof anibal de oliveira|3060-851|cantanhede"
@@ -3709,7 +3675,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.119,
-      "updatedAt": "2026-12-16T17:40:00+00:00",
+      "updatedAt": "2026-12-17T03:40:00+00:00",
       "lat": 38.77945,
       "lon": -9.12223,
       "sourceKey": "GALP|galp a.s. aeroporto (s/n)|ava marechal craveiro lopes|1700-277|lisboa"
@@ -3726,7 +3692,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.119,
-      "updatedAt": "2026-12-16T18:00:00+00:00",
+      "updatedAt": "2026-12-17T03:55:00+00:00",
       "lat": 38.767593,
       "lon": -9.171036,
       "sourceKey": "GALP|galp a.s. telheiras - eixo norte-sul (s/n)|rua frederico george - eixo n/s - sentido s/n|1600-468|lisboa"
@@ -3743,7 +3709,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.119,
-      "updatedAt": "2026-12-16T17:40:00+00:00",
+      "updatedAt": "2026-12-17T03:40:00+00:00",
       "lat": 38.779526,
       "lon": -9.123903,
       "sourceKey": "GALP|galp aeroporto (n/s)|ava marechal craveiro lopes|1700-277|lisboa"
@@ -3845,7 +3811,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.124,
-      "updatedAt": "2026-12-16T17:45:00+00:00",
+      "updatedAt": "2026-12-17T03:45:00+00:00",
       "lat": 41.14706,
       "lon": -8.531529,
       "sourceKey": "GALP|galp- gondomar|av.general humberto delgado|4420-155|gondomar"
@@ -3896,7 +3862,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.124,
-      "updatedAt": "2026-12-16T18:05:00+00:00",
+      "updatedAt": "2026-12-17T04:00:00+00:00",
       "lat": 41.164307,
       "lon": -8.639143,
       "sourceKey": "GALP|galp porto - francos|rotunda do bessa|4100-012|porto"
@@ -4117,7 +4083,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-16T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 39.767417,
       "lon": -8.775519,
       "sourceKey": "REPSOL|e.s. cova faias b|en 1 (ic2)|2420-354|leiria"
@@ -5358,7 +5324,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.146,
-      "updatedAt": "2026-12-14T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 41.603848,
       "lon": -8.550144,
       "sourceKey": "CEPSA|cepsa - a3 barcelos (por/val)|a3 auto est. porto/valenca, sub lanco braga/en201, (apartado 600, cp 4751)|4750-058|barcelos"
@@ -5375,7 +5341,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.146,
-      "updatedAt": "2026-12-14T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 41.60596,
       "lon": -8.550696,
       "sourceKey": "CEPSA|cepsa - a3 barcelos (val/por)|a3 auto est. porto/valenca, sub lanco braga/en201, (apartado 600, cp 4751)|4750-058|barcelos"
@@ -5528,7 +5494,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.146,
-      "updatedAt": "2026-12-14T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 39.4857,
       "lon": -8.158823,
       "sourceKey": "MOEVE|a23 abrantes (abr/lis)|a 23, km 44, sub-lanco abrantes - mouriscas, apt. 70|2200-037|abrantes"
@@ -5545,7 +5511,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.146,
-      "updatedAt": "2026-12-14T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 39.485092,
       "lon": -8.155059,
       "sourceKey": "MOEVE|a23 abrantes (lis/abr)|a 23, km 44, sub-lanco abrantes - mouriscas, apt. 70|2200-006|abrantes"
@@ -5630,7 +5596,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.146,
-      "updatedAt": "2026-12-14T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 40.348698,
       "lon": -8.172457,
       "sourceKey": "MOEVE|ip3 (cbr/vis)|ip 3, lanco chamadouro - raiva (antiga en2), km 222,100|3440-070|santa comba dao"
@@ -5647,7 +5613,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.146,
-      "updatedAt": "2026-12-14T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 40.349323,
       "lon": -8.172613,
       "sourceKey": "MOEVE|pa cepsa ip3 (vis-cbr)|ip 3, lanco chamadouro - raiva (antiga en2), km 222,100|3440-308|santa comba dao"
@@ -5851,7 +5817,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.149,
-      "updatedAt": "2026-12-16T18:00:00+00:00",
+      "updatedAt": "2026-12-17T03:55:00+00:00",
       "lat": 41.28921,
       "lon": -8.703153,
       "sourceKey": "GALP|galp a.s. vila do conde (porto/vila conde)|ic 1 - km 328 - modivas|4485-600|vila do conde"
@@ -5868,7 +5834,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.149,
-      "updatedAt": "2026-12-16T18:00:00+00:00",
+      "updatedAt": "2026-12-17T03:55:00+00:00",
       "lat": 41.289143,
       "lon": -8.704652,
       "sourceKey": "GALP|galp a.s. vila do conde (vila conde/porto)|a28 - km 12 - modivas|4485-600|vila do conde"
@@ -6310,7 +6276,7 @@
       "zone": "Algarve",
       "fuel": "GPL Auto",
       "price": 1.164,
-      "updatedAt": "2026-12-16T18:05:00+00:00",
+      "updatedAt": "2026-12-17T04:00:00+00:00",
       "lat": 37.13618,
       "lon": -8.110881,
       "sourceKey": "GALP|galp a.s. loule (loule/faro)|a22 km 62,500 - sublanco guia-loule 1 (loule/faro)|8100-000|loule"
@@ -6327,7 +6293,7 @@
       "zone": "Algarve",
       "fuel": "GPL Auto",
       "price": 1.164,
-      "updatedAt": "2026-12-16T18:05:00+00:00",
+      "updatedAt": "2026-12-17T04:00:00+00:00",
       "lat": 37.136974,
       "lon": -8.110044,
       "sourceKey": "GALP|galp a22 loule (faro/loule)|a. e. 22 km 62.5 sublanco guia / loule_aparta|8100-000|loule"
@@ -6344,7 +6310,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.164,
-      "updatedAt": "2026-12-16T17:45:00+00:00",
+      "updatedAt": "2026-12-17T03:45:00+00:00",
       "lat": 38.72579,
       "lon": -8.98711,
       "sourceKey": "GALP|galp a12 a.s. alcochete - pte vasco da gama (n/s)|acesso ponte vasco da gama, km 13,750 n/s|2890-201|alcochete"
@@ -6361,7 +6327,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.164,
-      "updatedAt": "2026-12-16T17:45:00+00:00",
+      "updatedAt": "2026-12-17T03:45:00+00:00",
       "lat": 38.72734,
       "lon": -8.987152,
       "sourceKey": "GALP|galp a12 a.s. alcochete - pte vasco da gama (s/n)|acesso sul da ponte vasco da gama km 13.6|2890-001|alcochete"
@@ -6497,7 +6463,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T08:10:00+00:00",
+      "updatedAt": "2026-12-17T00:10:00+00:00",
       "lat": 40.754807,
       "lon": -8.534985,
       "sourceKey": "REPSOL|as antua a - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a1. ao km. 254 - antua|3850-909|estarreja"
@@ -6514,7 +6480,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T08:10:00+00:00",
+      "updatedAt": "2026-12-17T00:10:00+00:00",
       "lat": 40.75632,
       "lon": -8.537286,
       "sourceKey": "REPSOL|as antua b - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a1. ao km. 255 - antua|3850-909|estarreja"
@@ -6531,7 +6497,7 @@
       "zone": "Alentejo",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T17:55:00+00:00",
+      "updatedAt": "2026-12-17T03:55:00+00:00",
       "lat": 37.923733,
       "lon": -8.243193,
       "sourceKey": "GALP|galp a.s. a2 aljustrel (n/s)|a.e.2 km 148|7600-000|aljustrel"
@@ -6548,7 +6514,7 @@
       "zone": "Alentejo",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T17:55:00+00:00",
+      "updatedAt": "2026-12-17T03:55:00+00:00",
       "lat": 37.92348,
       "lon": -8.241723,
       "sourceKey": "GALP|galp a.s. a2 aljustrel (s/n)|a2 - km 148 (s/n)|7600-000|aljustrel"
@@ -6633,7 +6599,7 @@
       "zone": "Algarve",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 37.2299,
       "lon": -8.264495,
       "sourceKey": "BP|bp- s. bartolomeu de messines area sul/norte 1100|ic1 i.p.1c lanco messines-guia km4|8375-014|silves"
@@ -6684,7 +6650,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 39.621147,
       "lon": -8.991193,
       "sourceKey": "BP|bp a-8 nazare sentido norte/sul|a8-km 5,2 sub-lanco pataias|2445-252|alcobaca"
@@ -6701,7 +6667,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T00:00:00+00:00",
+      "updatedAt": "2026-12-17T00:00:00+00:00",
       "lat": 39.619507,
       "lon": -8.991134,
       "sourceKey": "BP|bp a-8 nazare sentido sul/norte|a8-km 5,2 sub-lanco valado|2445-252|alcobaca"
@@ -6803,7 +6769,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T17:50:00+00:00",
+      "updatedAt": "2026-12-17T03:50:00+00:00",
       "lat": 39.15817,
       "lon": -9.226294,
       "sourceKey": "GALP|galp a8 a.s. torres vedras (n/s)|a 8 km 12.07|2565-646|torres vedras"
@@ -6820,7 +6786,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T17:50:00+00:00",
+      "updatedAt": "2026-12-17T03:50:00+00:00",
       "lat": 39.15679,
       "lon": -9.22618,
       "sourceKey": "GALP|galp a8 a.s. torres vedras (s/n)|a8 - km 12,070 - sub lanco carvalhal / campelos|2565-646|torres vedras"
@@ -6871,7 +6837,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T08:25:00+00:00",
+      "updatedAt": "2026-12-17T00:10:00+00:00",
       "lat": 41.101135,
       "lon": -8.597706,
       "sourceKey": "REPSOL|a s gaia b - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a1 ao km 295 sul/norte|4430-129|vila nova de gaia"
@@ -6888,7 +6854,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-16T08:20:00+00:00",
+      "updatedAt": "2026-12-17T00:10:00+00:00",
       "lat": 41.101418,
       "lon": -8.599467,
       "sourceKey": "REPSOL|as gaia a - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a1 ao km 295 sul/norte|4430-129|vila nova de gaia"
@@ -7045,23 +7011,6 @@
       "lat": 38.622807,
       "lon": -9.134171,
       "sourceKey": "BP|bp a2 seixal|a. e. 2 km 12 sublanco almada - fogueteiro|2840-000|seixal"
-    },
-    {
-      "id": "generico-a24-viseu-norte-viseu-3515-512",
-      "name": "A24 Viseu (Norte)",
-      "brand": "GENÉRICO",
-      "district": "Viseu",
-      "municipality": "Viseu",
-      "locality": "Bodiosa a Nova",
-      "address": "A24 Castro Daire Sul – Nó do IP5",
-      "postalCode": "3515-512",
-      "zone": "Centro",
-      "fuel": "GPL Auto",
-      "price": 1.179,
-      "updatedAt": "2026-12-07T10:35:00+00:00",
-      "lat": 40.7075,
-      "lon": -7.943055,
-      "sourceKey": "GENÉRICO|a24 viseu (norte)|a24 castro daire sul no do ip5|3515-512|viseu"
     },
     {
       "id": "galp-galp-a-s-a25-vouzela-viseu-aveiro-vouzela-3670-056",
@@ -7283,23 +7232,6 @@
       "lat": 38.745583,
       "lon": -8.930714,
       "sourceKey": "REPSOL|es alcochete - gespost - gestao e administracao de postos de abastecimento unipessoal lda|lugar do entroncamento|2890-009|alcochete"
-    },
-    {
-      "id": "repsol-e-s-ponte-de-lima-b-ponte-de-lima-4990-120",
-      "name": "E.S. PONTE DE LIMA B",
-      "brand": "REPSOL",
-      "district": "Viana do Castelo",
-      "municipality": "Ponte de Lima",
-      "locality": "S. Gonçalo - Arcozelo",
-      "address": "EN 201 Km 0,76/0,826",
-      "postalCode": "4990-120",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.189,
-      "updatedAt": "2026-12-07T10:25:00+00:00",
-      "lat": 41.76622,
-      "lon": -8.5945,
-      "sourceKey": "REPSOL|e.s. ponte de lima b|en 201 km 0,76/0,826|4990-120|ponte de lima"
     },
     {
       "id": "repsol-e-s-murca-murca-5090-000",
