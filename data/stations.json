@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T11:18:10.248150+00:00",
+  "generatedAt": "2026-12-19T16:20:43.165126+00:00",
   "sourceSummary": "Dataset gerado automaticamente a partir de data/Postos.csv",
-  "dataUpdatedAt": "2026-12-19T09:15:00+00:00",
+  "dataUpdatedAt": "2026-12-19T12:35:00+00:00",
   "stats": {
     "totalStations": 431,
     "withCoordinates": 431,
@@ -2927,7 +2927,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.109,
-      "updatedAt": "2026-12-18T09:35:00+00:00",
+      "updatedAt": "2026-12-19T11:45:00+00:00",
       "lat": 41.494,
       "lon": -8.36231,
       "sourceKey": "REPSOL|e.s. taipas|lugar porta da igrejas. martinho de sande|4800-826|guimaraes"
@@ -3505,7 +3505,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.119,
-      "updatedAt": "2026-12-16T10:20:00+00:00",
+      "updatedAt": "2026-12-19T12:35:00+00:00",
       "lat": 40.89171,
       "lon": -8.49362,
       "sourceKey": "REPSOL|e.s. s. joao madeira ii|av. dr. renato araujo|3700-000|sao joao da madeira"
