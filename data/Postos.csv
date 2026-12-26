@@ -8,7 +8,6 @@
 "bp ribeirinho";"Outro";"Arcos de Valdevez";"1,159 €";"BP";"GPL Auto";"2026-12-20 20:35";"Viana do Castelo";"Rua Ponte Velha, n 25Ribeirinho";"Parada";"4970-272";41.859408;-8.42645
 "Cepsa Povoa Santarém";"Outro";"Santarém";"1,086 €";"CEPSA";"GPL Auto";"2026-12-21 00:00";"Santarém";"EN 3 - Km 46";"Póvoa de Santarém";"2000-531";39.303;-8.68559
 "CEPSA Carregal do Sal";"Outro";"Carregal do Sal";"1,146 €";"CEPSA";"GPL Auto";"2026-12-21 00:00";"Viseu";"Arruamento Urbano a Sul da Vila s/nCarregal do Sal";"Carregal do Sal";"3430-154";40.4311;-7.99496
-"Anta - Espinho \"TOTAL\"";"Outro";"Espinho";"1,146 €";"CEPSA";"GPL Auto";"2026-12-21 00:00";"Aveiro";"Rua de Esmojães";"Esmojães - Anta";"4500-063";41.00042;-8.60527
 "BP MEIXOMIL";"Outro";"Paços de Ferreira";"1,159 €";"BP";"GPL Auto";"2026-12-21 00:00";"Porto";"Av. do Marco, nº 197";"Meixomil";"4595-225";41.28255;-8.38731
 "Posto  BP Bela Vista";"Outro";"Lisboa";"1,119 €";"BP";"GPL Auto";"2026-12-21 00:00";"Lisboa";"Av Marechal Antonio Spinola";"Lisboa";"1950-380";38.74944171;-9.10864097
 "CEPSA PENELA";"Outro";"Penela";"1,116 €";"CEPSA";"GPL Auto";"2026-12-21 00:00";"Coimbra";"Zona Industrial de Penela";"Zona Industrial";"3230-347";40.01569;-8.370878
@@ -33,14 +32,15 @@
 "Porto - Hosp. S. João";"Outro";"Porto";"1,086 €";"MOEVE";"GPL Auto";"2026-12-21 00:00";"Porto";"ESTRADA EXTERIOR DA CIRCUNVALAÇÃO Nº.7446 E 7448";"Porto";"4200-162";41.18306;-8.59851
 "Carrasquinho & Filhos - Vale Parra - Norte";"Outro";"Albufeira";"1,024 €";"CARRASQUINHO & FILHOS";"GPL Auto";"2026-12-21 00:00";"Faro";"EM 526";"Vale Parra - Guia";"8200-427";37.09515;-8.30434
 "Carrasquinho & Filhos - Tunes";"Outro";"Silves";"1,024 €";"CARRASQUINHO & FILHOS";"GPL Auto";"2026-12-21 00:00";"Faro";"Travessa Poeta António Aleixo\r\n";"Tunes-Gateiras ou Amendoais";"8365-231";37.16909;-8.26132
+"Anta - Espinho \"TOTAL\"";"Outro";"Espinho";"1,146 €";"CEPSA";"GPL Auto";"2026-12-21 00:00";"Aveiro";"Rua de Esmojães";"Esmojães - Anta";"4500-063";41.00042;-8.60527
 "A33 LANÇADA (MOITA/MONTIJO)";"Auto-estrada";"Montijo";"1,186 €";"MOEVE";"GPL Auto";"2026-12-21 00:00";"Setúbal";"A33 - km 30,4";"Sarilhos Grandes";"2870-521";38.66354;-8.956911
 "A33 LANÇADA (MONTIJO/MOITA)";"Auto-estrada";"Montijo";"1,186 €";"MOEVE";"GPL Auto";"2026-12-21 00:00";"Setúbal";"A33 - km 30,4";"Sarilhos Grandes";"2870-521";38.665188;-8.957188
 "AVEIRO (OESTE)";"Outro";"Aveiro";"1,129 €";"BP";"GPL Auto";"2026-12-21 00:00";"Aveiro";"EN 109 Km 57,8";"Aveiro";"3810-000";40.63187;-8.64133
 "BP  Beja (Variante)";"Outro";"Beja";"1,159 €";"BP";"GPL Auto";"2026-12-21 00:00";"Beja";"Rua António Sardinha";"Beja";"7800-403";38.00986;-7.87449
 "COIMBRA - PEDRULHA";"Outro";"Coimbra";"1,159 €";"BP";"GPL Auto";"2026-12-21 00:00";"Coimbra";"Rotunda da Pedrulha";"Coimbra-Cabeço da Romeira";"3020-000";40.238182;-8.43772
 "BP AV. PADRE CRUZ";"Outro";"Lisboa";"1,119 €";"BP";"GPL Auto";"2026-12-21 00:00";"Lisboa";"Av. Padre Cruz";"Lisboa";"1600-000";38.762511;-9.163239
-"Galp Vila Amélia (14734)";"Outro";"Palmela";"1,124 €";"GALP";"GPL Auto";"2026-12-21 00:00";"Setúbal";"Estrada de Vila Amélia 36";"Vila Amélia";"2950-805";38.57211;-9.002291
 "COMBUSTIVEIS BAIRRADA LDA(2)";"Outro";"Oliveira do Bairro";"1,089 €";"GALP";"GPL Auto";"2026-12-21 00:00";"Aveiro";"EN 235 (O-E) Km 13,400";"Oiã";"3770-059";40.55081;-8.544742
+"Galp Vila Amélia (14734)";"Outro";"Palmela";"1,124 €";"GALP";"GPL Auto";"2026-12-21 00:00";"Setúbal";"Estrada de Vila Amélia 36";"Vila Amélia";"2950-805";38.57211;-9.002291
 "Supremotiv, Lda";"Outro";"Loulé";"1,086 €";"MOEVE";"GPL Auto";"2026-12-21 00:00";"Faro";"Zona Industrial Lt-1";"Loulé";"8100-272";37.129475;-8.039609
 "CEPSA GUEIFAES";"Outro";"Maia";"1,086 €";"CEPSA";"GPL Auto";"2026-12-21 00:00";"Porto";"Avenida Dr. Germano Vieira, 559";"Maia";"4470-006";41.21748;-8.604181
 "BP PALMELA";"Outro";"Palmela";"1,139 €";"BP";"GPL Auto";"2026-12-21 00:00";"Setúbal";"E. N. 379 Bombas\r\nLage-S.Julião";"Volta da Pedra - Palmela";"2950-302";38.57734;-8.89189
@@ -53,10 +53,10 @@
 "CEPSA  Pinheiro da Bemposta";"Outro";"Oliveira de Azeméis";"1,146 €";"CEPSA";"GPL Auto";"2026-12-21 00:00";"Aveiro";"Rua de São Paio, 564";"Bemposta";"3720-463";40.7847;-8.491492
 "TFUEL - VENDAS NOVAS";"Outro";"Vendas Novas";"1,119 €";"TFUEL";"GPL Auto";"2026-12-21 00:00";"Évora";"Rua São João de Deus";"Vendas Novas";"7080-031";38.67433;-8.445581
 "REPSOL Coina";"Outro";"Barreiro";"1,139 €";"REPSOL";"GPL Auto";"2026-12-21 00:00";"Setúbal";"Estrada Nacional 10";"Coina";"2830-411";38.592712;-9.046671
-"SHELL Argoncilhe";"Outro";"Santa Maria da Feira";"1,099 €";"SHELL";"GPL Auto";"2026-12-21 00:05";"Aveiro";"Rua da Estrada Nacional Nº1 ";"Argoncilhe";"4505-007";41.01642;-8.557138
 "MOEVE Viana do Castelo - Cardielos";"Outro";"Viana do Castelo";"1,146 €";"MOEVE";"GPL Auto";"2026-12-21 00:05";"Viana do Castelo";"EN 202, Km 7550 - Lugar do Porto";"Cardielos";"4925-347";41.71166;-8.742154
 "PRIO Fânzeres";"Outro";"Gondomar";"1,039 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"Rua Dr. Severiano 130, Fânzeres";"Fânzeres";"4510-707";41.160137;-8.53055
 "PRIO Trofa";"Outro";"Trofa";"1,039 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"Rua Costa Ferreira nº 25 ";"Trofa";"4785-298";41.338908;-8.551626
+"SHELL Argoncilhe";"Outro";"Santa Maria da Feira";"1,099 €";"SHELL";"GPL Auto";"2026-12-21 00:05";"Aveiro";"Rua da Estrada Nacional Nº1 ";"Argoncilhe";"4505-007";41.01642;-8.557138
 "SHELL Mira-Sintra  (A16 Sul)";"Auto-estrada";"Sintra";"1,099 €";"SHELL";"GPL Auto";"2026-12-21 00:05";"Lisboa";"A 16 - IC16 - km 2,600 a 3,100";"Agualva-Cacém";"2735-395";38.787167;-9.298369
 "PRIO Samil";"Outro";"Oliveira de Azeméis";"1,019 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Aveiro";"Gaveto da Rua de Samil com a Rua da Devesa Velha - Lugar das Devesas";"Samil";"3720-716";40.890083;-8.47475
 "PRIO  Modivas";"Outro";"Vila do Conde";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"R. da Aldeia Nova 424";"Modivas";"4485-592";41.297985;-8.695786
@@ -75,17 +75,17 @@
 "BP A1 Santarém (Oeste)";"Auto-estrada";"Santarém";"1,179 €";"BP";"GPL Auto";"2026-12-21 00:05";"Santarém";"A. E. 1 - Km 84";"";"2001-701";39.393482;-8.640076
 "BP A2 SEIXAL";"Auto-estrada";"Seixal";"1,179 €";"BP";"GPL Auto";"2026-12-21 00:05";"Setúbal";"A. E. 2 Km 12 Sublanço Almada - Fogueteiro";"Torre da Marinha";"2840-000";38.622807;-9.134171
 "PRIO  Faro";"Outro";"Faro";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Faro";"EN 125-10 (Estrada do Aeroporto)";"Faro";"8005-146";37.03714;-7.957144
+"PRIO Canelas";"Outro";"Vila Nova de Gaia";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"Rua das Lajes, nº 1165";"Canelas";"4410-272";41.087156;-8.602517
 "PRIO Taveiro - Coimbra";"Outro";"Coimbra";"1,039 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Coimbra";"Lugar de Vale ou Presa e Telhões (ao lado do Retail Park de Taveiro)";"Taveiro";"3040-881";40.19243;-8.508243
 "PRIO Porto - Zona Industrial";"Outro";"Porto";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"Rua Engenheiro Ferreira Dias, Freguesia de Ramalde, 1104,1150";"Porto";"4100-247";41.17751;-8.648651
 "PRIO Gaia";"Outro";"Vila Nova de Gaia";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"Gaveto da Av. Vasco da Gama com a Rua de Baiza, nº1243 ";"Vilar de Andorinho";"4430-335";41.10897;-8.57401
 "PRIO Póvoa do Varzim";"Outro";"Póvoa de Varzim";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"Av. 25 de Abril";"Póvoa de Varzim ";"4490-000";41.39275;-8.75503
 "P12 - PRIO Porto - Estrada Circunvalação";"Outro";"Porto";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"Estrada Interior da Circunvalação n.º 10783 e 10853";"Porto";"4250-252";41.180435;-8.635366
 "PRIO Avanca";"Outro";"Estarreja";"1,049 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Aveiro";"E.N. 109 KM 41,6 - Valada - Avanca";"Avanca";"3860-000";40.8091;-8.57279
+"PRIO A16 - Sintra - Ranholas (poente)";"Auto-estrada";"Sintra";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Lisboa";"A16 Lanço Lourel (IC16) / Ranholas (IC19) km 9,500 Lado Poente";"Sintra";"2710-738";38.79298;-9.35923
 "PRIO Alta de Lisboa";"Outro";"Lisboa";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Lisboa";"Estrada Forte da Ameixoeira, Lote 29.1, Urbanização Alto do Lumiar\t\t\t\t\t\t\t";"Lisboa";"1750-114";38.7880851;-9.1470678
 "PRIO Vialonga";"Outro";"Vila Franca de Xira";"1,019 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Lisboa";"R 1º de Maio, Junqueira, Vialonga";"Vialonga";"2625-717";38.8604472;-9.1135722
-"PRIO A16 - Sintra - Ranholas (poente)";"Auto-estrada";"Sintra";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Lisboa";"A16 Lanço Lourel (IC16) / Ranholas (IC19) km 9,500 Lado Poente";"Sintra";"2710-738";38.79298;-9.35923
 "P08 - SHELL Amarante";"Outro";"Amarante";"1,109 €";"SHELL";"GPL Auto";"2026-12-21 00:05";"Porto";"Lugar do Ferro, nº 593";"Lufrei";"4600-681";41.262432;-8.062497
-"PRIO Canelas";"Outro";"Vila Nova de Gaia";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Porto";"Rua das Lajes, nº 1165";"Canelas";"4410-272";41.087156;-8.602517
 "PRIO Fernão Ferro";"Outro";"Seixal";"1,029 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Setúbal";"EN 378, km 9+800";"Fernão Ferro";"2865-300";38.559606;-9.100747
 "PRIO  Arroja";"Outro";"Odivelas";"1,019 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Lisboa";"Av. Acácias/R. Sara Afonso, Lote 10";"ARROJA, FAMÕES";"1685-655";38.79903;-9.19697
 "SHELL-RECAREI";"Outro";"Matosinhos";"1,089 €";"SHELL";"GPL Auto";"2026-12-21 00:05";"Porto";"Rua de Recarei/Rua de Redolhos";"Leça do Balio";"4465-648";41.206177;-8.633565
@@ -99,8 +99,8 @@
 "P50 - PRIO Marinhais";"Outro";"Salvaterra de Magos";"1,039 €";"PRIO";"GPL Auto";"2026-12-21 00:05";"Santarém";"Estrada Nacional 367, n.º 438 ";"Marinhais";"2125-121";39.049244;-8.708553
 "A8 OBIDOS ( LEI / LIS ) POENTE";"Auto-estrada";"Óbidos";"1,099 €";"SHELL";"GPL Auto";"2026-12-21 00:05";"Leiria";"A8 Sub-Lanço Gaeiras  - Apartado 93";"Caldas da Rainha";"2500-000";39.38781;-9.14929
 "A8 OBIDOS ( LIS / LEI ) NASCENTE";"Auto-estrada";"Óbidos";"1,099 €";"SHELL";"GPL Auto";"2026-12-21 00:05";"Leiria";"A8 Sub-Lanço Gaeiras  - Apartado 93";"Caldas da Rainha";"2500-000";39.38696;-9.15066
-"Repsol- LIXA (Av. Alto da Lixa nº 562)";"Outro";"Amarante";"1,129 €";"REPSOL";"GPL Auto";"2026-12-21 02:00";"Porto";"Av. Alto da Lixa, 562";"Alto da Lixa";"4615-013";41.315212;-8.139047
 "BP Mindelo";"Outro";"Vila do Conde";"1,109 €";"BP";"GPL Auto";"2026-12-21 02:00";"Porto";"EN 13, KM16.5";"Mindelo";"4485-470";41.3067;-8.70315
+"Repsol- LIXA (Av. Alto da Lixa nº 562)";"Outro";"Amarante";"1,129 €";"REPSOL";"GPL Auto";"2026-12-21 02:00";"Porto";"Av. Alto da Lixa, 562";"Alto da Lixa";"4615-013";41.315212;-8.139047
 "BP SALGUEIROS";"Outro";"Porto";"1,129 €";"BP";"GPL Auto";"2026-12-21 02:00";"Porto";"Rua Particular de Monsanto, 162-192";"Amial";"4250-360";41.17346;-8.61664
 "REPSOL Maia - Padrão da Moreira";"Outro";"Maia";"1,109 €";"REPSOL";"GPL Auto";"2026-12-21 02:00";"Porto";"Rua Conselheiro Luis Magalhães  ";"Maia";"4470-616";41.24609;-8.648967
 "REPSOL Paços de Ferreira";"Outro";"Paços de Ferreira";"1,129 €";"REPSOL";"GPL Auto";"2026-12-21 02:00";"Porto";"Via do Poder Local, S/N";"Paços de Ferreira";"4590-930";41.26708;-8.37683
@@ -192,16 +192,15 @@
 "PA INFORGAS  Fundão (Posto de Abastecimento de combustíveis)";"Outro";"Fundão";"1,125 €";"Genérico";"GPL Auto";"2026-12-21 16:55";"Castelo Branco";"Inforgás- Zona Industrial do Fundão, Lote 171";"Fundão";"6230-483";40.1777;-7.490709
 "Galp Barreiro";"Outro";"Barreiro";"1,134 €";"GALP";"GPL Auto";"2026-12-21 17:05";"Setúbal";"Av. Manuel dos Santos Cabanas";"Lavradio";"2835-000";38.656499;-9.053564
 "REPSOL Fundão A - R Cidade Covilhã";"Outro";"Fundão";"1,144 €";"REPSOL";"GPL Auto";"2026-12-21 17:15";"Castelo Branco";"Rua da Cidade da Covilhã, s/n";"Fundão";"6230-346";40.1424;-7.497109
-"ECOBRENT - Santarém Retail";"Área comercial (Hipermercados)";"Santarém";"1,079 €";"ECOBRENT";"GPL Auto";"2026-12-21 17:25";"Santarém";"Santarém Retail Park Quinta das Cegonhas, Lote 28";"Santarém";"2000-471";39.214977;-8.691306
 "ECOBRENT - Touguinhó";"Outro";"Vila do Conde";"1,039 €";"ECOBRENT";"GPL Auto";"2026-12-21 17:25";"Porto";"Avenida José Ramos Maia S/N,  4480-575 Touguinhó";"Touguinhó";"4480-575";41.392284;-8.700511
 "SOCIEDADE AUTOMÓVEIS CRUZ DE CRISTO, LDA (1)";"Outro";"Alcobaça";"1,149 €";"GALP";"GPL Auto";"2026-12-21 17:25";"Leiria";"Av. General Humberto Delgado";"Alcobaça";"2460-052";39.55952;-8.97807
 "ECOBRENT Modivas ";"Outro";"Vila do Conde";"1,039 €";"ECOBRENT";"GPL Auto";"2026-12-21 17:25";"Porto";"Avenida Fonte Cova 400";"Modivas";"4485-592";41.29811;-8.70692
 "ECOBRENT - Guia";"Outro";"Albufeira";"1,079 €";"ECOBRENT";"GPL Auto";"2026-12-21 17:25";"Faro";"EN 125, Km 66,6";"Cortelhas";"8200-413";37.12776;-8.29955
-"ECOBRENT - Viana do Castelo";"Outro";"Viana do Castelo";"1,079 €";"ECOBRENT";"GPL Auto";"2026-12-21 17:25";"Viana do Castelo";"Rua dos Carregais, 106";"Viana do Castelo";"4900-665";41.70683;-8.80188
+"ECOBRENT - Santarém Retail";"Área comercial (Hipermercados)";"Santarém";"1,079 €";"ECOBRENT";"GPL Auto";"2026-12-21 17:25";"Santarém";"Santarém Retail Park Quinta das Cegonhas, Lote 28";"Santarém";"2000-471";39.214977;-8.691306
 "VMF- Raposeira";"Outro";"Leiria";"1,056 €";"GALP";"GPL Auto";"2026-12-21 17:25";"Leiria";"Rua Dr. Diogo Almeida Pais Santos";"Colmeias";"2420-003";39.796231;-8.727059
+"ECOBRENT - Viana do Castelo";"Outro";"Viana do Castelo";"1,079 €";"ECOBRENT";"GPL Auto";"2026-12-21 17:25";"Viana do Castelo";"Rua dos Carregais, 106";"Viana do Castelo";"4900-665";41.70683;-8.80188
 "BP - Oeiras (Cacilhas )";"Outro";"Oeiras";"1,129 €";"BP";"GPL Auto";"2026-12-21 17:40";"Lisboa";"Rua do Colégio Militar";"Lugar de Cacilhas";"2780-239";38.70222;-9.30844
 "Espertocar, Lda.";"Outro";"Rio Maior";"1,129 €";"GALP";"GPL Auto";"2026-12-21 17:45";"Santarém";"E.N. 114, Km 49,6 ";"Rio Maior-Zona Industrial";"2040-000";39.31499;-8.92094
-"E.S. A-DOS-CUNHADOS";"Outro";"Torres Vedras";"1,154 €";"REPSOL";"GPL Auto";"2026-12-21 18:05";"Lisboa";"Rua 8 Setembro";"Á-dos-Cunhados";"2560-063";39.14572;-9.2822
 "Petrogravo";"Outro";"Oliveira de Frades";"1,119 €";"REPSOL";"GPL Auto";"2026-12-21 18:10";"Viseu";"Paredes de Gravo ";"Paredes de Gravo";"3680-174";40.7019;-8.245872
 "Galp- SOUSA & MARQUÊZ  (Horta das Figueiras- Évora)";"Outro";"Évora";"1,139 €";"GALP";"GPL Auto";"2026-12-21 18:20";"Évora";"Variante Ao Parque Industrial";"Évora";"7005-872";38.553825;-7.917911
 "REPSOL Famalicao Sul";"Outro";"Vila Nova de Famalicão";"1,139 €";"REPSOL";"GPL Auto";"2026-12-21 18:35";"Braga";"Av D Afonso Henriques EN 14 km 24500 LE";"Vila Nova de Famalicão";"4760-281";41.38188;-8.53853
@@ -245,7 +244,6 @@
 "Nautigas, CIAN, Lda - PA GPL Auto";"Outro";"Viana do Castelo";"1,095 €";"Genérico";"GPL Auto";"2026-12-23 10:20";"Viana do Castelo";"Av. Além do Rio, 744 - Areosa";"Viana do Castelo";"4900-580";41.72606;-8.859825
 "REPSOL Vila Verde";"Outro";"Vila Verde";"1,139 €";"REPSOL";"GPL Auto";"2026-12-23 10:30";"Braga";"Av. António Sérgio, S/N";"Vila Verde";"4730-709";41.644604;-8.436118
 "E.S. TAIPAS";"Outro";"Guimarães";"1,109 €";"REPSOL";"GPL Auto";"2026-12-23 11:05";"Braga";"Lugar Porta da Igrejas. Martinho de Sande";"Caldas das Taípas";"4800-826";41.494;-8.36231
-"E.S. CHAVES II";"Outro";"Chaves";"1,169 €";"REPSOL";"GPL Auto";"2026-12-23 11:20";"Vila Real";"Av. Santo Amaro, S/N";"Chaves";"5400-000";41.7395;-7.4761
 "E.S. SINES";"Outro";"Sines";"1,169 €";"REPSOL";"GPL Auto";"2026-12-23 15:25";"Setúbal";"Av. General Humberto Delgado M-N-O";"Sines";"7520-000";37.95812;-8.86573
 "E.S. ALMEIRIM";"Outro";"Almeirim";"1,129 €";"REPSOL";"GPL Auto";"2026-12-23 15:40";"Santarém";"Rua Coruche";"Frente Paça de Touros";"2080-000";39.20197;-8.62803
 "REPSOL Rotunda Fundão";"Outro";"Fundão";"1,144 €";"REPSOL";"GPL Auto";"2026-12-23 16:05";"Castelo Branco";"Rua Cidade da Covilha";"Fundão";"6230-346";40.15476;-7.496789
@@ -265,37 +263,36 @@
 "E.S. ALBERGARIA";"Outro";"Marinha Grande";"1,129 €";"REPSOL";"GPL Auto";"2026-12-25 00:00";"Leiria";"EN 242  Km 8,5 (Av Nª Srª Nazaré)";"Albergaria";"2430-011";39.7454;-8.89058
 "Teixeira & Martins, Automóveis, Lda., ";"Outro";"Esposende";"1,129 €";"GALP";"GPL Auto";"2026-12-25 00:00";"Braga";"EN 13 Km 43,15";"Gandra";"4740-475";41.52204;-8.7748
 "REPSOL Leião";"Outro";"Oeiras";"1,119 €";"REPSOL";"GPL Auto";"2026-12-25 00:00";"Lisboa";"Estrada Nacional 249/3 KM4.2 - Leião";"Porto Salvo";"2740-295";38.729534;-9.301707
-"REPSOL Matosinhos - IP4";"Outro";"Matosinhos";"1,109 €";"REPSOL";"GPL Auto";"2026-12-25 00:00";"Porto";"PROLONGAMENTO DA AVENIDA REPÚBLICA, S/N";"Matosinhos";"4450-130";41.18254;-8.676889
-"REPSOL Viana do Castelo - Av. Cap. Gaspar Castro";"Outro";"Viana do Castelo";"1,129 €";"REPSOL";"GPL Auto";"2026-12-25 00:00";"Viana do Castelo";"Av. Capitão Gaspar Castro";"Viana do Castelo";"4900-462";41.70079;-8.82319
 "Repsol Abrunheira";"Outro";"Sintra";"1,109 €";"REPSOL";"GPL Auto";"2026-12-25 00:00";"Lisboa";"E. N. 249-4 km 1,0";"Algueirão";"2725-114";38.77212;-9.35447
+"REPSOL Viana do Castelo - Av. Cap. Gaspar Castro";"Outro";"Viana do Castelo";"1,129 €";"REPSOL";"GPL Auto";"2026-12-25 00:00";"Viana do Castelo";"Av. Capitão Gaspar Castro";"Viana do Castelo";"4900-462";41.70079;-8.82319
+"REPSOL Matosinhos - IP4";"Outro";"Matosinhos";"1,109 €";"REPSOL";"GPL Auto";"2026-12-25 00:00";"Porto";"PROLONGAMENTO DA AVENIDA REPÚBLICA, S/N";"Matosinhos";"4450-130";41.18254;-8.676889
 "REPSOL SOURE I";"Outro";"Soure";"1,109 €";"REPSOL";"GPL Auto";"2026-12-25 00:00";"Coimbra";"Cruz-Nova";"Soure";"3130-200";40.064014;-8.618356
 "P. Comb.- Venda da Gaita";"Outro";"Tomar";"1,169 €";"GALP";"GPL Auto";"2026-12-25 09:05";"Santarém";"EN 113, Coca da Sobreira, Venda da Gaita";"TOMAR";"2300-620";39.61444;-8.43088
-"E.S. MANGUALDE";"Outro";"Mangualde";"1,159 €";"REPSOL";"GPL Auto";"2026-12-25 21:40";"Viseu";"IP 5";"Lavandeira";"3530-000";40.61653;-7.75982
-"E.S. VALENCA";"Outro";"Valença";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Viana do Castelo";"EN 13 Km 117 FAVAIS - ARÃO";"Arão- Valença";"4930-002";42.015051;-8.638627
-"E.S. VISEU-AV CAP H RIBEIRO";"Outro";"Viseu";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Viseu";"Av. Capitão Homem Ribeiro";"Viseu";"3500-000";40.66386;-7.91913
-"BP- S. Bartolomeu de Messines Área Sul/Norte 1100";"Outro";"Silves";"1,179 €";"BP";"GPL Auto";"2026-12-26 00:00";"Faro";"IC1 I.P.1c Lanço Messines-Guia Km4";"Barrocal";"8375-014";37.2299;-8.264495
-"Ilídio Mota - Palmeira 2";"Outro";"Braga";"1,104 €";"MOEVE";"GPL Auto";"2026-12-26 00:00";"Braga";"Avenida Cávado 268";"Palmeira";"4700-690";41.59746;-8.428921
-"E.S. VALONGO";"Outro";"Valongo";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Rua Fonsecas Dias nº 291";"Valongo";"4440-000";41.1857638888889;-8.48685555555556
-"E.S. PENAFIEL CIRCULAR";"Outro";"Penafiel";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Bouça Grande";"Milhundos";"4560-232";41.203603;-8.27085
-"E.S. ERMESINDE";"Outro";"Valongo";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Rua Elias Garcia nº 460";"Ermesinde";"4445-413";41.220761;-8.558206
+"E.S. CANAS DE SENHORIM";"Outro";"Nelas";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Viseu";"Rua da Estação - Lugar da Raposeira";"Canas de Senhorim";"3525-018";40.4961;-7.9047
+"E.S. FATIMA";"Outro";"Ourém";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Santarém";"Estrada de Leiria, n.º148 - Lugar de Barradas";"Fátima";"2495-407";39.64321;-8.68515
+"E.S. SANTA COMBA DAO";"Outro";"Santa Comba Dão";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Viseu";"R. Miguel Neves";"Santa Comba Dão";"3440-384";40.39775;-8.12854
+"E.S. MARCO DE CANAVEZES";"Outro";"Marco de Canaveses";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Av. Bombeiros Voluntários do Marco de Canavezes, 1002";"Marco de Canavezes";"4630-070";41.186696;-8.155601
+"Nunes, Alves & Filhos, Lda";"Outro";"Valongo";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Rua São Vicente, 1194";"Alfena";"4445-210";41.225674;-8.530641
+"E.S. PAÇOS DE FERREIRA II";"Outro";"Paços de Ferreira";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Rua Recta de Gomil, 152";"Frazão";"4595-144";41.2611;-8.39889
+"CEPSA ÓRFÃOS -  I (Poente)";"Outro";"Braga";"1,104 €";"MOEVE";"GPL Auto";"2026-12-26 00:00";"Braga";"Av. Cónego Jorge Peixoto Coutinho- variante 14";"Braga";"4700-000";41.543404;-8.440024
+"BP A-8 Nazaré Sentido Sul/Norte";"Auto-estrada";"Alcobaça";"1,179 €";"BP";"GPL Auto";"2026-12-26 00:00";"Leiria";"A8-Km 5,2 Sub-Lanço Valado";"Pataias";"2445-252";39.619507;-8.991134
+"BP A-8 Nazaré Sentido Norte/Sul";"Auto-estrada";"Alcobaça";"1,179 €";"BP";"GPL Auto";"2026-12-26 00:00";"Leiria";"A8-Km 5,2 Sub-Lanço Pataias";"Pataias";"2445-252";39.621147;-8.991193
 "E.S. CALDAS DA RAINHA";"Outro";"Caldas da Rainha";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Leiria";"EN 360 ( Nó de Lig. ao IC1)Águas Santas";"Sto Ónofre - Águas Santas";"2500-256";39.40614;-9.15249
 "E.S. S. JORGE BATALHA A";"Outro";"Batalha";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Leiria";"IC2, nº10, Casal da Amieira";"Batalha";"2440-477";39.64325;-8.843011
 "E.S. COVA FAIAS B";"Outro";"Leiria";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Leiria";"EN 1 (IC2)";"Cova das Faias";"2420-354";39.767417;-8.775519
-"E.S. PORTALEGRE";"Outro";"Portalegre";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Portalegre";"Rua Mestre João Serra Lt. D";"Zona Industrial";"7300-069";39.26658;-7.43713
+"E.S. ERMESINDE";"Outro";"Valongo";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Rua Elias Garcia nº 460";"Ermesinde";"4445-413";41.220761;-8.558206
 "E.S. ESTORIL";"Outro";"Cascais";"1,119 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Lisboa";"Av. Conde de Barcelona";"Estoril";"2775-000";38.7142;-9.38999
 "E.S. ALVERCA";"Outro";"Vila Franca de Xira";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Lisboa";"AV DO MARCO DA IV LEGUA 17";"Alverca";"2615-000";38.90655;-9.032439
 "E.S. CERCADO B";"Outro";"Loulé";"1,149 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Faro";"EN 125-CERCADO";"Loulé";"8100-287";37.10323;-8.07321
 "E.S. OLHAO";"Outro";"Olhão";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Faro";"EN 125";"Brancanes";"8700-207";37.030327;-7.850788
 "E.S. FROSSOS";"Outro";"Braga";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Braga";"EN 201 Km 62,8";"Lugar de Carreiro";"4700-000";41.56547;-8.45018
-"BP A-8 Nazaré Sentido Sul/Norte";"Auto-estrada";"Alcobaça";"1,179 €";"BP";"GPL Auto";"2026-12-26 00:00";"Leiria";"A8-Km 5,2 Sub-Lanço Valado";"Pataias";"2445-252";39.619507;-8.991134
-"BP A-8 Nazaré Sentido Norte/Sul";"Auto-estrada";"Alcobaça";"1,179 €";"BP";"GPL Auto";"2026-12-26 00:00";"Leiria";"A8-Km 5,2 Sub-Lanço Pataias";"Pataias";"2445-252";39.621147;-8.991193
-"E.S. FATIMA";"Outro";"Ourém";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Santarém";"Estrada de Leiria, n.º148 - Lugar de Barradas";"Fátima";"2495-407";39.64321;-8.68515
-"E.S. SANTA COMBA DAO";"Outro";"Santa Comba Dão";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Viseu";"R. Miguel Neves";"Santa Comba Dão";"3440-384";40.39775;-8.12854
-"E.S. CANAS DE SENHORIM";"Outro";"Nelas";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Viseu";"Rua da Estação - Lugar da Raposeira";"Canas de Senhorim";"3525-018";40.4961;-7.9047
-"E.S. MARCO DE CANAVEZES";"Outro";"Marco de Canaveses";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Av. Bombeiros Voluntários do Marco de Canavezes, 1002";"Marco de Canavezes";"4630-070";41.186696;-8.155601
-"Nunes, Alves & Filhos, Lda";"Outro";"Valongo";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Rua São Vicente, 1194";"Alfena";"4445-210";41.225674;-8.530641
-"E.S. PAÇOS DE FERREIRA II";"Outro";"Paços de Ferreira";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Rua Recta de Gomil, 152";"Frazão";"4595-144";41.2611;-8.39889
-"CEPSA ÓRFÃOS -  I (Poente)";"Outro";"Braga";"1,104 €";"MOEVE";"GPL Auto";"2026-12-26 00:00";"Braga";"Av. Cónego Jorge Peixoto Coutinho- variante 14";"Braga";"4700-000";41.543404;-8.440024
+"E.S. VALENCA";"Outro";"Valença";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Viana do Castelo";"EN 13 Km 117 FAVAIS - ARÃO";"Arão- Valença";"4930-002";42.015051;-8.638627
+"E.S. VALONGO";"Outro";"Valongo";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Rua Fonsecas Dias nº 291";"Valongo";"4440-000";41.1857638888889;-8.48685555555556
+"E.S. PENAFIEL CIRCULAR";"Outro";"Penafiel";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Bouça Grande";"Milhundos";"4560-232";41.203603;-8.27085
+"E.S. PORTALEGRE";"Outro";"Portalegre";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Portalegre";"Rua Mestre João Serra Lt. D";"Zona Industrial";"7300-069";39.26658;-7.43713
+"E.S. VISEU-AV CAP H RIBEIRO";"Outro";"Viseu";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Viseu";"Av. Capitão Homem Ribeiro";"Viseu";"3500-000";40.66386;-7.91913
+"BP- S. Bartolomeu de Messines Área Sul/Norte 1100";"Outro";"Silves";"1,179 €";"BP";"GPL Auto";"2026-12-26 00:00";"Faro";"IC1 I.P.1c Lanço Messines-Guia Km4";"Barrocal";"8375-014";37.2299;-8.264495
+"Ilídio Mota - Palmeira 2";"Outro";"Braga";"1,104 €";"MOEVE";"GPL Auto";"2026-12-26 00:00";"Braga";"Avenida Cávado 268";"Palmeira";"4700-690";41.59746;-8.428921
 "REPSOL Gandra - Rotunda Oliveiras";"Outro";"Paredes";"1,139 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"VIA ROTA DOS MÓVEIS, n.º 50";"Gandra";"4585-325";41.196667;-8.434161
 "E.S.FELGUEIRAS II";"Outro";"Felgueiras";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Porto";"Av. Dr. Ribeiro Magalhães";"Felgueiras";"4610-000";41.36054;-8.1927
 "REPSOL - BRAGA - PISCINAS II";"Outro";"Braga";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Braga";"Av. Frei Bartolomeu dos Mártires (Circular)";"Braga";"4715-213";41.55135;-8.405958
@@ -305,55 +302,13 @@
 "REPSOL Seia";"Outro";"Seia";"1,189 €";"REPSOL";"GPL Auto";"2026-12-26 00:00";"Guarda";"Avª Terras de Sena-Quintela-Seia";"Seia";"6270-485";40.4209;-7.712581
 "GALP Oliveira do Douro -  V.N. de Gaia";"Outro";"Vila Nova de Gaia";"1,114 €";"GALP";"GPL Auto";"2026-12-26 00:00";"Porto";"Avenida Vasco da Gama, 1538";"Vila Nova de Gaia";"4430-247";41.11363;-8.59042
 "REPSOL Armamar";"Outro";"Armamar";"1,189 €";"REPSOL";"GPL Auto";"2026-12-26 00:05";"Viseu";"LUGAR BICA DO HOSPITAL";"Armamar";"5110-152";41.097977;-7.685744
+"V Lucas Lda. - PA BP Corroios";"Outro";"Seixal";"1,129 €";"BP";"GPL Auto";"2026-12-26 00:05";"Setúbal";"EN 10 Km 5,9 Posto BP";"Corroios";"2855-084";38.63932;-9.150242
+"BP FÃO";"Outro";"Esposende";"1,159 €";"BP";"GPL Auto";"2026-12-26 00:05";"Braga";"EN 13 Km 40,5 (Av. S. Cristóvão) ";"Fão";"4740-321";41.504212;-8.762344
 "Posto GALP Lousã EN342  - Anibal Antunes Bandeira, Lda ";"Outro";"Lousã";"1,149 €";"GALP";"GPL Auto";"2026-12-26 00:05";"Coimbra";"EN 342 ao Km 8,75 (Variante Lousã-Miranda do Corvo)";"Zona Industrial do Alto do Padrão";"3200-133";40.11746;-8.28732
 "PETROPOSTOS COMERCIO DE COMBUSTIVEIS LDA";"Outro";"Coimbra";"1,109 €";"GALP";"GPL Auto";"2026-12-26 00:05";"Coimbra";"Circular Externa de Coimbra";"Coimbra- Ribeira de Coselhas";"3000-125";40.22189;-8.43117
 "E.S. MACEIRINHA";"Outro";"Leiria";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 00:05";"Leiria";"EN 356 Km 5,625";"MACEIRINHA";"2405-026";39.67874;-8.90934
-"V Lucas Lda. - PA BP Corroios";"Outro";"Seixal";"1,129 €";"BP";"GPL Auto";"2026-12-26 00:05";"Setúbal";"EN 10 Km 5,9 Posto BP";"Corroios";"2855-084";38.63932;-9.150242
-"BP FÃO";"Outro";"Esposende";"1,159 €";"BP";"GPL Auto";"2026-12-26 00:05";"Braga";"EN 13 Km 40,5 (Av. S. Cristóvão) ";"Fão";"4740-321";41.504212;-8.762344
 "GALP Castro Daire - LDL Combustíveis, Lda";"Outro";"Castro Daire";"1,064 €";"GALP";"GPL Auto";"2026-12-26 00:10";"Viseu";"Avenida Maria Alcina Fadista, 1156";"Castro Daire";"3600-199";40.910305;-7.928194
 "E.S. TROFA";"Outro";"Trofa";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 00:25";"Porto";"RUA DAS INDUSTRIAS 655";"Trofa";"4785-624";41.32683;-8.56734
-"GALP A.S. Aeroporto (S/N)";"Outro";"Lisboa";"1,119 €";"GALP";"GPL Auto";"2026-12-26 03:40";"Lisboa";"Avª Marechal CrAveiro Lopes";"Lisboa";"1700-277";38.77945;-9.12223
-"GALP Aeroporto (N/S)";"Outro";"Lisboa";"1,119 €";"GALP";"GPL Auto";"2026-12-26 03:40";"Lisboa";"Avª Marechal Craveiro Lopes";"Lisboa";"1700-277";38.779526;-9.123903
-"GALP-  Gondomar";"Outro";"Gondomar";"1,124 €";"GALP";"GPL Auto";"2026-12-26 03:45";"Porto";"Av.General Humberto Delgado";"Gondomar";"4420-155";41.14706;-8.531529
-"GALP A12 A.S. Alcochete - Pte Vasco da Gama (N/S)";"Auto-estrada";"Alcochete";"1,164 €";"GALP";"GPL Auto";"2026-12-26 03:45";"Setúbal";"Acesso Ponte Vasco da Gama, Km 13,750 N/S";"Samouco";"2890-201";38.72579;-8.98711
-"GALP A12 A.S. Alcochete - Pte Vasco da Gama (S/N)";"Área comercial (Hipermercados)";"Alcochete";"1,164 €";"GALP";"GPL Auto";"2026-12-26 03:45";"Setúbal";"Acesso Sul da Ponte Vasco da Gama Km 13.6";"Alcochete";"2890-001";38.72734;-8.987152
-"GALP A8 A.S. Torres Vedras (N/S)";"Auto-estrada";"Torres Vedras";"1,179 €";"GALP";"GPL Auto";"2026-12-26 03:50";"Lisboa";"A 8 Km 12.07";"Ramalhal";"2565-646";39.15817;-9.226294
-"GALP A8 A.S. Torres Vedras (S/N)";"Auto-estrada";"Torres Vedras";"1,179 €";"GALP";"GPL Auto";"2026-12-26 03:50";"Lisboa";"A8 - km 12,070 - Sub lanço Carvalhal / Campelos";"Ramalhal";"2565-646";39.15679;-9.22618
-"GALP A.S. A2 Aljustrel (S/N)";"Auto-estrada";"Aljustrel";"1,179 €";"GALP";"GPL Auto";"2026-12-26 03:55";"Beja";"A2 - Km 148 (S/N)";"Aljustrel";"7600-000";37.92348;-8.241723
-"GALP A.S. A2 Aljustrel (N/S)";"Auto-estrada";"Aljustrel";"1,179 €";"GALP";"GPL Auto";"2026-12-26 03:55";"Beja";"A.E.2 Km 148";"Aljustrel";"7600-000";37.923733;-8.243193
-"GALP A.S. Telheiras - Eixo Norte-Sul (S/N)";"Outro";"Lisboa";"1,119 €";"GALP";"GPL Auto";"2026-12-26 03:55";"Lisboa";"Rua Frederico George - Eixo N/S - Sentido S/N";"Lisboa";"1600-468";38.767593;-9.171036
-"GALP A.S. Vila do Conde (Vila Conde/Porto)";"Auto-estrada";"Vila do Conde";"1,149 €";"GALP";"GPL Auto";"2026-12-26 04:00";"Porto";"A28 - km 12 - Modivas";"Labruge";"4485-600";41.289143;-8.704652
-"GALP A.S. Vila do Conde (Porto/Vila Conde)";"Auto-estrada";"Vila do Conde";"1,149 €";"GALP";"GPL Auto";"2026-12-26 04:00";"Porto";"IC 1 - Km 328 - Modivas";"Labruge";"4485-600";41.28921;-8.703153
-"GALP Porto - Francos";"Outro";"Porto";"1,124 €";"GALP";"GPL Auto";"2026-12-26 04:00";"Porto";"Rotunda do Bessa";"Porto";"4100-012";41.164307;-8.639143
-"GALP A.S. A23 Vila Velha de Rodão (N/S)";"Auto-estrada";"Vila Velha de Ródão";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:05";"Castelo Branco";"A23 - Km 80 - Fratel";"Gardete";"6030-013";39.574207;-7.782874
-"GALP A.S. A23 Vila Velha de Rodão (S/N)";"Auto-estrada";"Vila Velha de Ródão";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:05";"Castelo Branco";"A23 - Km 80 - Fratel";"Fratel";"6030-012";39.572548;-7.78226
-"GALP A.S. Loulé (Loulé/Faro)";"Auto-estrada";"Loulé";"1,164 €";"GALP";"GPL Auto";"2026-12-26 04:05";"Faro";"A22 – Km 62,500 - Sublanço Guia-Loulé 1 (Loulé/Faro)";"Franqueada";"8100-000";37.13618;-8.110881
-"GALP A22 Loulé (Faro/Loulé)";"Auto-estrada";"Loulé";"1,164 €";"GALP";"GPL Auto";"2026-12-26 04:05";"Faro";"A. E. 22 Km 62.5 Sublanço Guia / Loulé_Aparta";"Loulé";"8100-000";37.136974;-8.110044
-"GALP A.S. A23 Guarda (N/S)";"Auto-estrada";"Guarda";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:05";"Guarda";"A23 - Km 213,3";"Arrifana";"6300-035";40.54398;-7.216512
-"GALP A.S. A23 Guarda (S/N)";"Auto-estrada";"Guarda";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:05";"Guarda";"A23 - Km 213,3 (S/N)";"Guarda";"6300-000";40.543446;-7.215042
-"GALP A.S. Aveiras Cima (N/S)";"Auto-estrada";"Azambuja";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:10";"Lisboa";"A.E.1 Km 44,000";"Aveiras de Cima";"2050-071";39.124374;-8.907065
-"GALP A.S. Aveiras Cima (S/N)";"Auto-estrada";"Azambuja";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:10";"Lisboa";"A1 - Km 44";"Aveiras de Cima";"2050-000";39.122275;-8.907926
-"GALP A2 A.S. Palmela (S/N)";"Auto-estrada";"Palmela";"1,164 €";"GALP";"GPL Auto";"2026-12-26 04:10";"Setúbal";"A2 - Km 31,200";"Vale de Touros";"2950-137";38.585865;-8.929574
-"GALP A.S. Salvaterra de Magos (N/S)";"Auto-estrada";"Salvaterra de Magos";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:10";"Santarém";"A. E. 13 Km 60.4  Sublanço Almeirim / Salvaterra";"Marinhais";"2125-125";39.058243;-8.667848
-"GALP A.S. Salvaterra de Magos (S/N)";"Auto-estrada";"Salvaterra de Magos";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:10";"Santarém";"A.13 Km 60,4  Sublanço Almeirim / Marateca";"Marinhais";"2125-125";39.057034;-8.666127
-"GALP A25  Aveiro - Estádio (AVEIRO/VISEU)";"Auto-estrada";"Aveiro";"1,149 €";"GALP";"GPL Auto";"2026-12-26 04:15";"Aveiro";"Auto Estrada A25 / Itinerário Principal IP5, ao km 15.200, Sublanço Nó do Estádio";"Eixo";"3800-911";40.65997;-8.591281
-"GALP A25 A.S. Aveiro - Estádio (V/AV)";"Auto-estrada";"Aveiro";"1,149 €";"GALP";"GPL Auto";"2026-12-26 04:15";"Aveiro";"Auto Estrada A25 / Itinerário Principal IP5, ao km 15.200, Sublanço Nó do Estádio";"Eixo";"3800-911";40.662167;-8.592444
-"GALP A.S. A25 Vouzela (Viseu/Aveiro)";"Auto-estrada";"Vouzela";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:15";"Viseu";"A25 km 53,600";"Campia";"3670-056";40.686817;-8.230022
-"GALP A25 Vouzela (Aveiro/Viseu)";"Auto-estrada";"Vouzela";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:15";"Viseu";"A.E. A25 - IP5, Km 7,90 e 8,30 do Sub -Lanço Talhadas/Vouzela - Lanço Nódo IC2";"Campia";"3670-056";40.686275;-8.232481
-"GALP A.S. Matosinhos (A/M)";"Auto-estrada";"Matosinhos";"1,134 €";"GALP";"GPL Auto";"2026-12-26 04:15";"Porto";"A4/IP4, Km 3,2 e 4,1 - SCUT Grande Porto, Lanço Sendim-Águas Santas, Sublanço Sendim Norte";"Custóias";"4460-739";41.20541;-8.64073
-"GALP A4 A.S. Matosinhos (Matosinhos/Amarante)";"Auto-estrada";"Matosinhos";"1,134 €";"GALP";"GPL Auto";"2026-12-26 04:15";"Porto";"A4/ IP4 Km 3,08 e 4,10 Sublanço Nó de Custóias";"Custóias";"4460-739";41.204453;-8.640317
-"GALP Vila Nova de Gaia (Norte)";"Outro";"Vila Nova de Gaia";"1,114 €";"GALP";"GPL Auto";"2026-12-26 04:20";"Porto";"Via 8 - Santa Marinha (Lado rio)";"Vila Nova de Gaia";"4400-698";41.1403;-8.63289
-"GALP A3 A.S. Trofa (Por/Bra)";"Auto-estrada";"Trofa";"1,134 €";"GALP";"GPL Auto";"2026-12-26 04:25";"Porto";"A3 - Km 11 - Lugar de Vilar de Lila";"Vilar da Lila";"4785-209";41.263548;-8.563295
-"GALP A3 A.S. Trofa (Bra/Por)";"Auto-estrada";"Trofa";"1,134 €";"GALP";"GPL Auto";"2026-12-26 04:25";"Porto";"A3 - Km 11 - Lugar de Vilar de Lila";"Vilar de Lila";"4785-209";41.264493;-8.564415
-"GALP Senhora da Hora";"Outro";"Matosinhos";"1,124 €";"GALP";"GPL Auto";"2026-12-26 04:25";"Porto";"E.N. 12 – Estrada da Circunvalação – nº 12040";"Sra. Hora - Matosinhos";"4460-282";41.182222;-8.647778
-"Galp A.S. Pombal (S/N)";"Auto-estrada";"Pombal";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:30";"Leiria";"A 1 - Km 166,7 - Lisboa/Porto";"Pombal";"3100-000";40.01132;-8.600008
-"Galp A.S. Pombal (N/S)";"Auto-estrada";"Pombal";"1,179 €";"GALP";"GPL Auto";"2026-12-26 04:30";"Leiria";"A1 - Km 166,7 - Porto/Lisboa";"Redinha";"3100-000";40.01513;-8.59995
-"GALP A.S. Águas Santas (Porto/Amar)";"Auto-estrada";"Maia";"1,134 €";"GALP";"GPL Auto";"2026-12-26 04:30";"Porto";"A 4 - Km 9,8 - Porto/Amarante";"Maia";"4425-547";41.19994;-8.566581
-"GALP A.S. Águas Santas (Amar/Porto)";"Auto-estrada";"Maia";"1,134 €";"GALP";"GPL Auto";"2026-12-26 04:30";"Porto";"A4- A.E.Amarante/Porto, Km 9.8";"Maia";"4425-547";41.20092;-8.568215
-"GALP A.S. Oeiras (Lisb/Casc)";"Auto-estrada";"Oeiras";"1,144 €";"GALP";"GPL Auto";"2026-12-26 04:30";"Lisboa";"A 5 A. E. Lisboa/Cascais Km 9.6";"Oeiras";"2780-201";38.715042;-9.284689
-"GALP A.S. Oeiras (Casc/Lisb)";"Auto-estrada";"Oeiras";"1,144 €";"GALP";"GPL Auto";"2026-12-26 04:30";"Lisboa";"A 5 - Km 9,6 - Cascais/Lisboa";"Oeiras";"2780-201";38.715027;-9.284626
-"GALP A.S. Vilamoura - (Albufeira/Vilamoura)";"Outro";"Loulé";"1,139 €";"GALP";"GPL Auto";"2026-12-26 04:35";"Faro";"Av. João Pires Meireles";"Quarteira";"8125-000";37.08225;-8.117939
-"GALP Sines";"Outro";"Sines";"1,109 €";"GALP";"GPL Auto";"2026-12-26 04:35";"Setúbal";"AV.GENERAL HUMBERTO DELGADO";"Sines";"7520-106";37.95935;-8.859145
 "Ferreira, Silva e Espirito Lda";"Outro";"Sever do Vouga";"1,159 €";"Genérico";"GPL Auto";"2026-12-26 07:00";"Aveiro";"Zona Industrial dos Padrões n.º 587";"Sever do Vouga";"3740-295";40.73628;-8.37964
 "AB Fonseca Combustiveis - Produtos BP";"Outro";"Leiria";"0,998 €";"BP";"GPL Auto";"2026-12-26 08:00";"Leiria";"Estrada dos Pinheiros, 550";"Leiria";"2415-566";39.76685;-8.79344
 "REPSOL Torres Novas NÓ A1/A23 ";"Outro";"Torres Novas";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 08:05";"Santarém";"Lugar da Lameira Grande, Videla - Fig da Zibreira - Z.I da Zibreira ";"Zibreira";"2350-838";39.477825;-8.623297
@@ -377,9 +332,9 @@
 "ES 1169 - 2A CIRCULAR (SUL/NORTE) - Gespost - Gestão e Administração de Postos de Abastecimento Unipessoal LDA";"Outro";"Lisboa";"1,119 €";"REPSOL";"GPL Auto";"2026-12-26 08:15";"Lisboa";"2ª Circular sentido Sul/Norte Avenida Marechal Craveiro Lopes  ";"Lisboa";"1700-284";38.76278;-9.1412
 "ES REPSOL Benfica B - Estádio da Luz";"Outro";"Lisboa";"1,119 €";"REPSOL";"GPL Auto";"2026-12-26 08:15";"Lisboa";"Av. Eusébio da Silva Ferreira (Estádio da Luz) ";"Lisboa";"1500-313";38.755417;-9.183167
 "E.S. VILA CHA";"Outro";"Barreiro";"1,139 €";"REPSOL";"GPL Auto";"2026-12-26 08:15";"Setúbal";"EM 510";"Lugar Vila Chã";"2835-490";38.636239;-9.044358
+"AS GAIA A - Gespost - Gestão e Administração de Postos de Abastecimento Unipessoal LDA";"Auto-estrada";"Vila Nova de Gaia";"1,179 €";"REPSOL";"GPL Auto";"2026-12-26 08:20";"Porto";"A1 ao Km 295 Sul/Norte ";"Vila Nova de Gaia";"4430-129";41.101418;-8.599467
 "REPSOL Mem Martins B";"Outro";"Sintra";"1,109 €";"REPSOL";"GPL Auto";"2026-12-26 08:20";"Lisboa";"Alto do Forte Rua das Vagens - Mem Martins ";"Mem Martins";"2725-260";38.78333;-9.338441
 "Estação de Serviço de Aveiro Rotunda";"Outro";"Aveiro";"1,134 €";"REPSOL";"GPL Auto";"2026-12-26 08:20";"Aveiro";"Zona Industrial da Taboeira Qta Simão Sul  Sector II";"Aveiro";"3800-055";40.6516;-8.60898
-"AS GAIA A - Gespost - Gestão e Administração de Postos de Abastecimento Unipessoal LDA";"Auto-estrada";"Vila Nova de Gaia";"1,179 €";"REPSOL";"GPL Auto";"2026-12-26 08:20";"Porto";"A1 ao Km 295 Sul/Norte ";"Vila Nova de Gaia";"4430-129";41.101418;-8.599467
 "ES 1138 - 2A CIRCULAR (NORTE/SUL) - Gespost - Gestão e Administração de Postos de Abastecimento Unipessoal LDA";"Outro";"Lisboa";"1,119 €";"REPSOL";"GPL Auto";"2026-12-26 08:25";"Lisboa";"2ª Circular sentido Norte/Sul Avenida Marechal Craveiro Lopes  ";"Lisboa";"1700-284";38.763382;-9.140311
 "Área de Serviço de Grandola A Norte - Sul";"Auto-estrada";"Grândola";"1,179 €";"REPSOL";"GPL Auto";"2026-12-26 08:25";"Setúbal";"A2 Km 111,0 Sublanço Grândola Norte / Grândola Sul";"Grândola";"7570-512";38.16753;-8.492921
 "ES  CONSTITUICAO - Gespost - Gestão e Administração de Postos de Abastecimento Unipessoal LDA";"Outro";"Porto";"1,149 €";"REPSOL";"GPL Auto";"2026-12-26 08:25";"Porto";"Rua da Constituição nº 2570";"Porto";"4000-000";41.165108;-8.628078
@@ -387,6 +342,51 @@
 "Área de Serviço Repsol Almada A33";"Auto-estrada";"Almada";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 08:25";"Setúbal";"A 33 Km 2,5 ";"Costa de Caparica";"2825-279";38.637806;-9.198797
 "E.S. PONTE DE LIMA B";"Outro";"Ponte de Lima";"1,129 €";"REPSOL";"GPL Auto";"2026-12-26 08:35";"Viana do Castelo";"EN 201 Km 0,76/0,826";"S. Gonçalo - Arcozelo";"4990-120";41.76622;-8.5945
 "ARM – Soc.Algarvia de Comb.lda";"Outro";"Portimão";"1,149 €";"GALP";"GPL Auto";"2026-12-26 09:15";"Faro";"EN 124-1 (V6)";"Alto do Quintão";"8500-000";37.130362;-8.54542
-"E.S. GUARDA - MILEU";"Outro";"Guarda";"1,139 €";"REPSOL";"GPL Auto";"2026-12-26 10:15";"Guarda";"Av. Cidade de Bejar";"Castelos Velhos";"6300-373";40.54162;-7.2607
 "E.S. MEALHADA A";"Outro";"Mealhada";"1,149 €";"REPSOL";"GPL Auto";"2026-12-26 11:35";"Aveiro";"EN 1 Km 217,2";"Porto Seixo";"3050-000";40.364032;-8.453945
 "Paralelo Alternativo - Comércio de Combustíveis, Ldª";"Outro";"Coimbra";"1,109 €";"GALP";"GPL Auto";"2026-12-26 12:10";"Coimbra";"IC 2 Km 183,4";"Antanhol- Banhos Secos";"3000-032";40.167801;-8.456432
+"E.S. GUARDA - MILEU";"Outro";"Guarda";"1,139 €";"REPSOL";"GPL Auto";"2026-12-26 12:25";"Guarda";"Av. Cidade de Bejar";"Castelos Velhos";"6300-373";40.54162;-7.2607
+"E.S. CHAVES II";"Outro";"Chaves";"1,169 €";"REPSOL";"GPL Auto";"2026-12-26 12:55";"Vila Real";"Av. Santo Amaro, S/N";"Chaves";"5400-000";41.7395;-7.4761
+"E.S. MANGUALDE";"Outro";"Mangualde";"1,159 €";"REPSOL";"GPL Auto";"2026-12-26 14:00";"Viseu";"IP 5";"Lavandeira";"3530-000";40.61653;-7.75982
+"E.S. A-DOS-CUNHADOS";"Outro";"Torres Vedras";"1,154 €";"REPSOL";"GPL Auto";"2026-12-26 16:30";"Lisboa";"Rua 8 Setembro";"Á-dos-Cunhados";"2560-063";39.14572;-9.2822
+"GALP A.S. Aeroporto (S/N)";"Outro";"Lisboa";"1,119 €";"GALP";"GPL Auto";"2026-12-26 17:40";"Lisboa";"Avª Marechal CrAveiro Lopes";"Lisboa";"1700-277";38.77945;-9.12223
+"GALP Aeroporto (N/S)";"Outro";"Lisboa";"1,119 €";"GALP";"GPL Auto";"2026-12-26 17:40";"Lisboa";"Avª Marechal Craveiro Lopes";"Lisboa";"1700-277";38.779526;-9.123903
+"GALP-  Gondomar";"Outro";"Gondomar";"1,124 €";"GALP";"GPL Auto";"2026-12-26 17:45";"Porto";"Av.General Humberto Delgado";"Gondomar";"4420-155";41.14706;-8.531529
+"GALP A12 A.S. Alcochete - Pte Vasco da Gama (N/S)";"Auto-estrada";"Alcochete";"1,164 €";"GALP";"GPL Auto";"2026-12-26 17:45";"Setúbal";"Acesso Ponte Vasco da Gama, Km 13,750 N/S";"Samouco";"2890-201";38.72579;-8.98711
+"GALP A12 A.S. Alcochete - Pte Vasco da Gama (S/N)";"Área comercial (Hipermercados)";"Alcochete";"1,164 €";"GALP";"GPL Auto";"2026-12-26 17:45";"Setúbal";"Acesso Sul da Ponte Vasco da Gama Km 13.6";"Alcochete";"2890-001";38.72734;-8.987152
+"GALP A8 A.S. Torres Vedras (N/S)";"Auto-estrada";"Torres Vedras";"1,179 €";"GALP";"GPL Auto";"2026-12-26 17:50";"Lisboa";"A 8 Km 12.07";"Ramalhal";"2565-646";39.15817;-9.226294
+"GALP A8 A.S. Torres Vedras (S/N)";"Auto-estrada";"Torres Vedras";"1,179 €";"GALP";"GPL Auto";"2026-12-26 17:50";"Lisboa";"A8 - km 12,070 - Sub lanço Carvalhal / Campelos";"Ramalhal";"2565-646";39.15679;-9.22618
+"GALP A.S. Vila do Conde (Vila Conde/Porto)";"Auto-estrada";"Vila do Conde";"1,149 €";"GALP";"GPL Auto";"2026-12-26 17:55";"Porto";"A28 - km 12 - Modivas";"Labruge";"4485-600";41.289143;-8.704652
+"GALP A.S. A2 Aljustrel (S/N)";"Auto-estrada";"Aljustrel";"1,179 €";"GALP";"GPL Auto";"2026-12-26 17:55";"Beja";"A2 - Km 148 (S/N)";"Aljustrel";"7600-000";37.92348;-8.241723
+"GALP A.S. A2 Aljustrel (N/S)";"Auto-estrada";"Aljustrel";"1,179 €";"GALP";"GPL Auto";"2026-12-26 17:55";"Beja";"A.E.2 Km 148";"Aljustrel";"7600-000";37.923733;-8.243193
+"GALP A.S. Telheiras - Eixo Norte-Sul (S/N)";"Outro";"Lisboa";"1,119 €";"GALP";"GPL Auto";"2026-12-26 17:55";"Lisboa";"Rua Frederico George - Eixo N/S - Sentido S/N";"Lisboa";"1600-468";38.767593;-9.171036
+"GALP A.S. Loulé (Loulé/Faro)";"Auto-estrada";"Loulé";"1,164 €";"GALP";"GPL Auto";"2026-12-26 18:00";"Faro";"A22 – Km 62,500 - Sublanço Guia-Loulé 1 (Loulé/Faro)";"Franqueada";"8100-000";37.13618;-8.110881
+"GALP A22 Loulé (Faro/Loulé)";"Auto-estrada";"Loulé";"1,164 €";"GALP";"GPL Auto";"2026-12-26 18:00";"Faro";"A. E. 22 Km 62.5 Sublanço Guia / Loulé_Aparta";"Loulé";"8100-000";37.136974;-8.110044
+"GALP A.S. Vila do Conde (Porto/Vila Conde)";"Auto-estrada";"Vila do Conde";"1,149 €";"GALP";"GPL Auto";"2026-12-26 18:00";"Porto";"IC 1 - Km 328 - Modivas";"Labruge";"4485-600";41.28921;-8.703153
+"GALP Porto - Francos";"Outro";"Porto";"1,124 €";"GALP";"GPL Auto";"2026-12-26 18:00";"Porto";"Rotunda do Bessa";"Porto";"4100-012";41.164307;-8.639143
+"GALP A.S. A23 Vila Velha de Rodão (N/S)";"Auto-estrada";"Vila Velha de Ródão";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:05";"Castelo Branco";"A23 - Km 80 - Fratel";"Gardete";"6030-013";39.574207;-7.782874
+"GALP A.S. A23 Vila Velha de Rodão (S/N)";"Auto-estrada";"Vila Velha de Ródão";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:05";"Castelo Branco";"A23 - Km 80 - Fratel";"Fratel";"6030-012";39.572548;-7.78226
+"GALP A2 A.S. Palmela (S/N)";"Auto-estrada";"Palmela";"1,164 €";"GALP";"GPL Auto";"2026-12-26 18:05";"Setúbal";"A2 - Km 31,200";"Vale de Touros";"2950-137";38.585865;-8.929574
+"GALP A.S. A23 Guarda (N/S)";"Auto-estrada";"Guarda";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:05";"Guarda";"A23 - Km 213,3";"Arrifana";"6300-035";40.54398;-7.216512
+"GALP A.S. A23 Guarda (S/N)";"Auto-estrada";"Guarda";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:05";"Guarda";"A23 - Km 213,3 (S/N)";"Guarda";"6300-000";40.543446;-7.215042
+"GALP A.S. Aveiras Cima (N/S)";"Auto-estrada";"Azambuja";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:10";"Lisboa";"A.E.1 Km 44,000";"Aveiras de Cima";"2050-071";39.124374;-8.907065
+"GALP A.S. Aveiras Cima (S/N)";"Auto-estrada";"Azambuja";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:10";"Lisboa";"A1 - Km 44";"Aveiras de Cima";"2050-000";39.122275;-8.907926
+"GALP A.S. Salvaterra de Magos (N/S)";"Auto-estrada";"Salvaterra de Magos";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:10";"Santarém";"A. E. 13 Km 60.4  Sublanço Almeirim / Salvaterra";"Marinhais";"2125-125";39.058243;-8.667848
+"GALP A.S. Salvaterra de Magos (S/N)";"Auto-estrada";"Salvaterra de Magos";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:10";"Santarém";"A.13 Km 60,4  Sublanço Almeirim / Marateca";"Marinhais";"2125-125";39.057034;-8.666127
+"GALP A.S. Matosinhos (A/M)";"Auto-estrada";"Matosinhos";"1,134 €";"GALP";"GPL Auto";"2026-12-26 18:10";"Porto";"A4/IP4, Km 3,2 e 4,1 - SCUT Grande Porto, Lanço Sendim-Águas Santas, Sublanço Sendim Norte";"Custóias";"4460-739";41.20541;-8.64073
+"GALP A4 A.S. Matosinhos (Matosinhos/Amarante)";"Auto-estrada";"Matosinhos";"1,134 €";"GALP";"GPL Auto";"2026-12-26 18:10";"Porto";"A4/ IP4 Km 3,08 e 4,10 Sublanço Nó de Custóias";"Custóias";"4460-739";41.204453;-8.640317
+"GALP A25  Aveiro - Estádio (AVEIRO/VISEU)";"Auto-estrada";"Aveiro";"1,149 €";"GALP";"GPL Auto";"2026-12-26 18:15";"Aveiro";"Auto Estrada A25 / Itinerário Principal IP5, ao km 15.200, Sublanço Nó do Estádio";"Eixo";"3800-911";40.65997;-8.591281
+"GALP A25 A.S. Aveiro - Estádio (V/AV)";"Auto-estrada";"Aveiro";"1,149 €";"GALP";"GPL Auto";"2026-12-26 18:15";"Aveiro";"Auto Estrada A25 / Itinerário Principal IP5, ao km 15.200, Sublanço Nó do Estádio";"Eixo";"3800-911";40.662167;-8.592444
+"GALP A.S. A25 Vouzela (Viseu/Aveiro)";"Auto-estrada";"Vouzela";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:15";"Viseu";"A25 km 53,600";"Campia";"3670-056";40.686817;-8.230022
+"GALP A25 Vouzela (Aveiro/Viseu)";"Auto-estrada";"Vouzela";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:15";"Viseu";"A.E. A25 - IP5, Km 7,90 e 8,30 do Sub -Lanço Talhadas/Vouzela - Lanço Nódo IC2";"Campia";"3670-056";40.686275;-8.232481
+"GALP Vila Nova de Gaia (Norte)";"Outro";"Vila Nova de Gaia";"1,114 €";"GALP";"GPL Auto";"2026-12-26 18:15";"Porto";"Via 8 - Santa Marinha (Lado rio)";"Vila Nova de Gaia";"4400-698";41.1403;-8.63289
+"GALP Senhora da Hora";"Outro";"Matosinhos";"1,124 €";"GALP";"GPL Auto";"2026-12-26 18:20";"Porto";"E.N. 12 – Estrada da Circunvalação – nº 12040";"Sra. Hora - Matosinhos";"4460-282";41.182222;-8.647778
+"GALP A3 A.S. Trofa (Por/Bra)";"Auto-estrada";"Trofa";"1,134 €";"GALP";"GPL Auto";"2026-12-26 18:25";"Porto";"A3 - Km 11 - Lugar de Vilar de Lila";"Vilar da Lila";"4785-209";41.263548;-8.563295
+"GALP A3 A.S. Trofa (Bra/Por)";"Auto-estrada";"Trofa";"1,134 €";"GALP";"GPL Auto";"2026-12-26 18:25";"Porto";"A3 - Km 11 - Lugar de Vilar de Lila";"Vilar de Lila";"4785-209";41.264493;-8.564415
+"Galp A.S. Pombal (S/N)";"Auto-estrada";"Pombal";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:25";"Leiria";"A 1 - Km 166,7 - Lisboa/Porto";"Pombal";"3100-000";40.01132;-8.600008
+"GALP A.S. Oeiras (Lisb/Casc)";"Auto-estrada";"Oeiras";"1,144 €";"GALP";"GPL Auto";"2026-12-26 18:25";"Lisboa";"A 5 A. E. Lisboa/Cascais Km 9.6";"Oeiras";"2780-201";38.715042;-9.284689
+"GALP A.S. Oeiras (Casc/Lisb)";"Auto-estrada";"Oeiras";"1,144 €";"GALP";"GPL Auto";"2026-12-26 18:25";"Lisboa";"A 5 - Km 9,6 - Cascais/Lisboa";"Oeiras";"2780-201";38.715027;-9.284626
+"Galp A.S. Pombal (N/S)";"Auto-estrada";"Pombal";"1,179 €";"GALP";"GPL Auto";"2026-12-26 18:30";"Leiria";"A1 - Km 166,7 - Porto/Lisboa";"Redinha";"3100-000";40.01513;-8.59995
+"GALP A.S. Águas Santas (Porto/Amar)";"Auto-estrada";"Maia";"1,134 €";"GALP";"GPL Auto";"2026-12-26 18:30";"Porto";"A 4 - Km 9,8 - Porto/Amarante";"Maia";"4425-547";41.19994;-8.566581
+"GALP A.S. Águas Santas (Amar/Porto)";"Auto-estrada";"Maia";"1,134 €";"GALP";"GPL Auto";"2026-12-26 18:30";"Porto";"A4- A.E.Amarante/Porto, Km 9.8";"Maia";"4425-547";41.20092;-8.568215
+"GALP A.S. Vilamoura - (Albufeira/Vilamoura)";"Outro";"Loulé";"1,139 €";"GALP";"GPL Auto";"2026-12-26 18:30";"Faro";"Av. João Pires Meireles";"Quarteira";"8125-000";37.08225;-8.117939
+"GALP Sines";"Outro";"Sines";"1,109 €";"GALP";"GPL Auto";"2026-12-26 18:30";"Setúbal";"AV.GENERAL HUMBERTO DELGADO";"Sines";"7520-106";37.95935;-8.859145
