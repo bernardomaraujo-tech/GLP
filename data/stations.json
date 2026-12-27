@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T21:16:55.212408+00:00",
+  "generatedAt": "2026-12-27T03:39:53.375144+00:00",
   "sourceSummary": "Dataset gerado automaticamente a partir de data/Postos.csv",
-  "dataUpdatedAt": "2026-12-26T18:30:00+00:00",
+  "dataUpdatedAt": "2026-12-27T00:05:00+00:00",
   "stats": {
-    "totalStations": 390,
-    "withCoordinates": 390,
-    "withPrice": 390
+    "totalStations": 388,
+    "withCoordinates": 388,
+    "withPrice": 388
   },
   "stations": [
     {
@@ -2162,7 +2162,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.104,
-      "updatedAt": "2026-12-26T00:00:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 41.543404,
       "lon": -8.440024,
       "sourceKey": "MOEVE|cepsa orfaos - i (poente)|av. conego jorge peixoto coutinho- variante 14|4700-000|braga"
@@ -2179,7 +2179,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.104,
-      "updatedAt": "2026-12-26T00:00:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 41.59746,
       "lon": -8.428921,
       "sourceKey": "MOEVE|ilidio mota - palmeira 2|avenida cavado 268|4700-690|braga"
@@ -2332,7 +2332,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.109,
-      "updatedAt": "2026-12-26T12:10:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 40.167801,
       "lon": -8.456432,
       "sourceKey": "GALP|paralelo alternativo - comercio de combustiveis, lda|ic 2 km 183,4|3000-032|coimbra"
@@ -2910,7 +2910,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.119,
-      "updatedAt": "2026-12-26T00:00:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 40.35054,
       "lon": -8.5794,
       "sourceKey": "GALP|galp cantanhede - estacao das colinas|av. prof anibal de oliveira|3060-851|cantanhede"
@@ -3256,23 +3256,6 @@
       "sourceKey": "GENÉRICO|pa inforgas fundao (posto de abastecimento de combustiveis)|inforgas- zona industrial do fundao, lote 171|6230-483|fundao"
     },
     {
-      "id": "galp-posto-rainha-da-feira-lda-santa-maria-da-feira-4520-112",
-      "name": "Posto Rainha da Feira, Lda",
-      "brand": "GALP",
-      "district": "Aveiro",
-      "municipality": "Santa Maria da Feira",
-      "locality": "Espargo",
-      "address": "Zona Industrial do Roligo",
-      "postalCode": "4520-112",
-      "zone": "Centro",
-      "fuel": "GPL Auto",
-      "price": 1.127,
-      "updatedAt": "2026-12-17T11:30:00+00:00",
-      "lat": 40.92342,
-      "lon": -8.56923,
-      "sourceKey": "GALP|posto rainha da feira, lda|zona industrial do roligo|4520-112|santa maria da feira"
-    },
-    {
       "id": "bp-aveiro-oeste-aveiro-3810-000",
       "name": "AVEIRO (OESTE)",
       "brand": "BP",
@@ -3369,7 +3352,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-25T00:00:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 41.52204,
       "lon": -8.7748,
       "sourceKey": "GALP|teixeira & martins, automoveis, lda.,|en 13 km 43,15|4740-475|esposende"
@@ -3590,7 +3573,7 @@
       "zone": "Alentejo",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-26T00:00:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 39.26658,
       "lon": -7.43713,
       "sourceKey": "REPSOL|e.s. portalegre|rua mestre joao serra lt. d|7300-069|portalegre"
@@ -4446,23 +4429,6 @@
       "sourceKey": "REPSOL|repsol gandra - rotunda oliveiras|via rota dos moveis, n.o 50|4585-325|paredes"
     },
     {
-      "id": "repsol-repsol-ourem-gt-petro-ourem-2490-506",
-      "name": "Repsol Ourém - GT Petro",
-      "brand": "REPSOL",
-      "district": "Santarém",
-      "municipality": "Ourém",
-      "locality": "Ourém",
-      "address": "Rua 1º de Dezembro, n.º 232",
-      "postalCode": "2490-506",
-      "zone": "Lisboa e Vale do Tejo",
-      "fuel": "GPL Auto",
-      "price": 1.139,
-      "updatedAt": "2026-12-17T10:25:00+00:00",
-      "lat": 39.66291,
-      "lon": -8.57091,
-      "sourceKey": "REPSOL|repsol ourem - gt petro|rua 1o de dezembro, n.o 232|2490-506|ourem"
-    },
-    {
       "id": "repsol-e-s-vila-cha-barreiro-2835-490",
       "name": "E.S. VILA CHA",
       "brand": "REPSOL",
@@ -5228,6 +5194,23 @@
       "sourceKey": "GALP|galp tourais (seia)|en 231|6270-581|seia"
     },
     {
+      "id": "repsol-repsol-seia-seia-6270-485",
+      "name": "REPSOL Seia",
+      "brand": "REPSOL",
+      "district": "Guarda",
+      "municipality": "Seia",
+      "locality": "Seia",
+      "address": "Avª Terras de Sena-Quintela-Seia",
+      "postalCode": "6270-485",
+      "zone": "Centro",
+      "fuel": "GPL Auto",
+      "price": 1.149,
+      "updatedAt": "2026-12-27T00:00:00+00:00",
+      "lat": 40.4209,
+      "lon": -7.712581,
+      "sourceKey": "REPSOL|repsol seia|ava terras de sena-quintela-seia|6270-485|seia"
+    },
+    {
       "id": "galp-galp-cst-leiria-lisboa-13114-alcobaca-2460-715",
       "name": "GALP CST (Leiria-Lisboa) - 13114",
       "brand": "GALP",
@@ -5443,7 +5426,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2026-12-26T00:05:00+00:00",
+      "updatedAt": "2026-12-27T00:05:00+00:00",
       "lat": 41.504212,
       "lon": -8.762344,
       "sourceKey": "BP|bp fao|en 13 km 40,5 (av. s. cristovao)|4740-321|esposende"
@@ -6038,7 +6021,7 @@
       "zone": "Algarve",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-26T00:00:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 37.2299,
       "lon": -8.264495,
       "sourceKey": "BP|bp- s. bartolomeu de messines area sul/norte 1100|ic1 i.p.1c lanco messines-guia km4|8375-014|silves"
@@ -6089,7 +6072,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-26T00:00:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 39.621147,
       "lon": -8.991193,
       "sourceKey": "BP|bp a-8 nazare sentido norte/sul|a8-km 5,2 sub-lanco pataias|2445-252|alcobaca"
@@ -6106,7 +6089,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2026-12-26T00:00:00+00:00",
+      "updatedAt": "2026-12-27T00:00:00+00:00",
       "lat": 39.619507,
       "lon": -8.991134,
       "sourceKey": "BP|bp a-8 nazare sentido sul/norte|a8-km 5,2 sub-lanco valado|2445-252|alcobaca"
@@ -6569,23 +6552,6 @@
       "lat": 40.53441,
       "lon": -7.243571,
       "sourceKey": "REPSOL|e.s. guarda sul rotunda|av veiga simao, parque industrial da guarda|6300-625|guarda"
-    },
-    {
-      "id": "repsol-repsol-seia-seia-6270-485",
-      "name": "REPSOL Seia",
-      "brand": "REPSOL",
-      "district": "Guarda",
-      "municipality": "Seia",
-      "locality": "Seia",
-      "address": "Avª Terras de Sena-Quintela-Seia",
-      "postalCode": "6270-485",
-      "zone": "Centro",
-      "fuel": "GPL Auto",
-      "price": 1.189,
-      "updatedAt": "2026-12-26T00:00:00+00:00",
-      "lat": 40.4209,
-      "lon": -7.712581,
-      "sourceKey": "REPSOL|repsol seia|ava terras de sena-quintela-seia|6270-485|seia"
     },
     {
       "id": "repsol-repsol-armamar-armamar-5110-152",
