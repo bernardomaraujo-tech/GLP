@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T13:44:39.534982+00:00",
+  "generatedAt": "2026-12-31T23:01:19.329966+00:00",
   "sourceSummary": "Dataset gerado automaticamente a partir de data/Postos.csv",
-  "dataUpdatedAt": "2026-12-31T13:40:00+00:00",
+  "dataUpdatedAt": "2026-12-31T22:50:00+00:00",
   "stats": {
-    "totalStations": 415,
-    "withCoordinates": 415,
-    "withPrice": 415
+    "totalStations": 416,
+    "withCoordinates": 416,
+    "withPrice": 416
   },
   "stations": [
     {
@@ -360,7 +360,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 0.999,
-      "updatedAt": "2026-12-29T07:00:00+00:00",
+      "updatedAt": "2026-12-31T14:05:00+00:00",
       "lat": 38.802612,
       "lon": -9.336308,
       "sourceKey": "INTERMARCHÉ|intermarche algueirao - mem martins|avenida capitaes de abril, lote 103|2725-037|sintra"
@@ -683,7 +683,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.019,
-      "updatedAt": "2026-12-31T13:40:00+00:00",
+      "updatedAt": "2026-12-31T19:40:00+00:00",
       "lat": 38.792127,
       "lon": -9.214949,
       "sourceKey": "INTERMARCHÉ|posto de abastecimento - intermarche de famoes|urb. quinta do segulim, lote ea-01|1675-351|odivelas"
@@ -1516,7 +1516,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.059,
-      "updatedAt": "2026-12-29T14:05:00+00:00",
+      "updatedAt": "2026-12-31T14:30:00+00:00",
       "lat": 41.37069,
       "lon": -8.31226,
       "sourceKey": "BP|bp vizela rotunda|rua guilherme caldas peixoto|4815-435|vizela"
@@ -1839,7 +1839,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.085,
-      "updatedAt": "2026-12-28T13:35:00+00:00",
+      "updatedAt": "2026-12-31T14:25:00+00:00",
       "lat": 41.57053,
       "lon": -8.685565,
       "sourceKey": "GENÉRICO|pa feitos -barcelos|rua da estrada nacional 103, km 12,100|4750-442|barcelos"
@@ -2842,7 +2842,7 @@
       "zone": "Algarve",
       "fuel": "GPL Auto",
       "price": 1.109,
-      "updatedAt": "2026-12-29T09:35:00+00:00",
+      "updatedAt": "2026-12-31T17:35:00+00:00",
       "lat": 37.02859,
       "lon": -7.90614,
       "sourceKey": "GALP|a. pinto, lda.(1)|en 125 km 107,6|8005-528|faro"
@@ -3052,23 +3052,6 @@
       "sourceKey": "REPSOL|repsol maia - padrao da moreira|rua conselheiro luis magalhaes|4470-616|maia"
     },
     {
-      "id": "repsol-repsol-matosinhos-ip4-matosinhos-4450-130",
-      "name": "REPSOL Matosinhos - IP4",
-      "brand": "REPSOL",
-      "district": "Porto",
-      "municipality": "Matosinhos",
-      "locality": "Matosinhos",
-      "address": "PROLONGAMENTO DA AVENIDA REPÚBLICA, S/N",
-      "postalCode": "4450-130",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.109,
-      "updatedAt": "2026-12-31T09:40:00+00:00",
-      "lat": 41.18254,
-      "lon": -8.676889,
-      "sourceKey": "REPSOL|repsol matosinhos - ip4|prolongamento da avenida republica, s/n|4450-130|matosinhos"
-    },
-    {
       "id": "bp-bp-terroso-povoa-de-varzim-4495-524",
       "name": "BP TERROSO",
       "brand": "BP",
@@ -3114,7 +3097,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.109,
-      "updatedAt": "2026-12-28T00:00:00+00:00",
+      "updatedAt": "2026-12-31T14:00:00+00:00",
       "lat": 41.220761,
       "lon": -8.558206,
       "sourceKey": "REPSOL|e.s. ermesinde|rua elias garcia no 460|4445-413|valongo"
@@ -3318,7 +3301,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.119,
-      "updatedAt": "2026-12-28T00:00:00+00:00",
+      "updatedAt": "2026-12-31T15:20:00+00:00",
       "lat": 40.626743,
       "lon": -8.652549,
       "sourceKey": "REPSOL|repsol aveiro - no sul a|avenida da universidade|3810-489|aveiro"
@@ -3760,7 +3743,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-28T00:00:00+00:00",
+      "updatedAt": "2026-12-31T16:15:00+00:00",
       "lat": 40.63187,
       "lon": -8.64133,
       "sourceKey": "BP|aveiro (oeste)|en 109 km 57,8|3810-000|aveiro"
@@ -3777,7 +3760,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-31T07:00:00+00:00",
+      "updatedAt": "2026-12-31T15:35:00+00:00",
       "lat": 40.637491,
       "lon": -8.639779,
       "sourceKey": "BP|posto bp aveiro forca|av. francisco sa carneiro forca|3810-265|aveiro"
@@ -3930,7 +3913,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-30T09:40:00+00:00",
+      "updatedAt": "2026-12-31T14:55:00+00:00",
       "lat": 39.767417,
       "lon": -8.775519,
       "sourceKey": "REPSOL|e.s. cova faias b|en 1 (ic2)|2420-354|leiria"
@@ -3964,7 +3947,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-30T00:00:00+00:00",
+      "updatedAt": "2026-12-31T16:25:00+00:00",
       "lat": 39.7454,
       "lon": -8.89058,
       "sourceKey": "REPSOL|e.s. albergaria|en 242 km 8,5 (av na sra nazare)|2430-011|marinha grande"
@@ -4117,7 +4100,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-31T07:15:00+00:00",
+      "updatedAt": "2026-12-31T19:20:00+00:00",
       "lat": 41.24876,
       "lon": -8.25595,
       "sourceKey": "BP|bp - meinedo|av. magneto, 980|4620-350|lousada"
@@ -4219,7 +4202,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-30T12:55:00+00:00",
+      "updatedAt": "2026-12-31T17:30:00+00:00",
       "lat": 39.472076,
       "lon": -8.195447,
       "sourceKey": "REPSOL|e.s. abrantes|av. d. joao i, lote 2|2200-484|abrantes"
@@ -4270,7 +4253,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-28T21:00:00+00:00",
+      "updatedAt": "2026-12-31T21:45:00+00:00",
       "lat": 39.237055,
       "lon": -8.703657,
       "sourceKey": "GALP|j. m. cordeiro, lda.(1)|rua o|2000-000|santarem"
@@ -4287,7 +4270,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.129,
-      "updatedAt": "2026-12-28T21:00:00+00:00",
+      "updatedAt": "2026-12-31T21:40:00+00:00",
       "lat": 39.23667,
       "lon": -8.7033,
       "sourceKey": "GALP|j. m. cordeiro, lda.(2)|rua o|2000-000|santarem"
@@ -4644,10 +4627,27 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.134,
-      "updatedAt": "2026-12-28T19:30:00+00:00",
+      "updatedAt": "2026-12-31T19:40:00+00:00",
       "lat": 38.656499,
       "lon": -9.053564,
       "sourceKey": "GALP|galp barreiro|av. manuel dos santos cabanas|2835-000|barreiro"
+    },
+    {
+      "id": "galp-sociedade-combustiveis-silva-do-vale-lda-viana-do-castelo-4900-496",
+      "name": "Sociedade Combustiveis Silva do Vale, Ldª",
+      "brand": "GALP",
+      "district": "Viana do Castelo",
+      "municipality": "Viana do Castelo",
+      "locality": "Viana do Castelo",
+      "address": "Av. 25 de Abril",
+      "postalCode": "4900-496",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.134,
+      "updatedAt": "2026-12-31T16:10:00+00:00",
+      "lat": 41.694361,
+      "lon": -8.838212,
+      "sourceKey": "GALP|sociedade combustiveis silva do vale, lda|av. 25 de abril|4900-496|viana do castelo"
     },
     {
       "id": "generico-pa-petromoderno-pombal-3100-555",
@@ -4763,7 +4763,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.139,
-      "updatedAt": "2026-12-30T00:00:00+00:00",
+      "updatedAt": "2026-12-31T14:10:00+00:00",
       "lat": 40.54162,
       "lon": -7.2607,
       "sourceKey": "REPSOL|e.s. guarda - mileu|av. cidade de bejar|6300-373|guarda"
@@ -4801,6 +4801,23 @@
       "lat": 39.353305,
       "lon": -9.362397,
       "sourceKey": "BP|peniche - av. mons. bastos|av. monsenhor bastos|2520-000|peniche"
+    },
+    {
+      "id": "repsol-repsol-matosinhos-ip4-matosinhos-4450-130",
+      "name": "REPSOL Matosinhos - IP4",
+      "brand": "REPSOL",
+      "district": "Porto",
+      "municipality": "Matosinhos",
+      "locality": "Matosinhos",
+      "address": "PROLONGAMENTO DA AVENIDA REPÚBLICA, S/N",
+      "postalCode": "4450-130",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.139,
+      "updatedAt": "2026-12-31T22:50:00+00:00",
+      "lat": 41.18254,
+      "lon": -8.676889,
+      "sourceKey": "REPSOL|repsol matosinhos - ip4|prolongamento da avenida republica, s/n|4450-130|matosinhos"
     },
     {
       "id": "repsol-e-s-gandra-paredes-paredes-4440-115",
@@ -5545,7 +5562,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.149,
-      "updatedAt": "2026-12-30T19:10:00+00:00",
+      "updatedAt": "2026-12-31T19:55:00+00:00",
       "lat": 39.55952,
       "lon": -8.97807,
       "sourceKey": "GALP|sociedade automoveis cruz de cristo, lda (1)|av. general humberto delgado|2460-052|alcobaca"
@@ -5613,7 +5630,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.154,
-      "updatedAt": "2026-12-30T23:35:00+00:00",
+      "updatedAt": "2026-12-31T18:40:00+00:00",
       "lat": 39.14572,
       "lon": -9.2822,
       "sourceKey": "REPSOL|e.s. a-dos-cunhados|rua 8 setembro|2560-063|torres vedras"
@@ -5885,7 +5902,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2026-12-31T10:35:00+00:00",
+      "updatedAt": "2026-12-31T19:10:00+00:00",
       "lat": 41.859408,
       "lon": -8.42645,
       "sourceKey": "BP|bp ribeirinho|rua ponte velha, n 25ribeirinho|4970-272|arcos de valdevez"
@@ -5902,7 +5919,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2026-12-30T14:25:00+00:00",
+      "updatedAt": "2026-12-31T14:40:00+00:00",
       "lat": 40.61653,
       "lon": -7.75982,
       "sourceKey": "REPSOL|e.s. mangualde|ip 5|3530-000|mangualde"
@@ -6106,7 +6123,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.169,
-      "updatedAt": "2026-12-28T07:20:00+00:00",
+      "updatedAt": "2026-12-31T18:50:00+00:00",
       "lat": 39.61444,
       "lon": -8.43088,
       "sourceKey": "GALP|p. comb.- venda da gaita|en 113, coca da sobreira, venda da gaita|2300-620|tomar"
@@ -6157,7 +6174,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.169,
-      "updatedAt": "2026-12-28T11:35:00+00:00",
+      "updatedAt": "2026-12-31T16:55:00+00:00",
       "lat": 41.7395,
       "lon": -7.4761,
       "sourceKey": "REPSOL|e.s. chaves ii|av. santo amaro, s/n|5400-000|chaves"
@@ -6888,7 +6905,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.189,
-      "updatedAt": "2026-12-30T00:00:00+00:00",
+      "updatedAt": "2026-12-31T13:50:00+00:00",
       "lat": 40.4209,
       "lon": -7.712581,
       "sourceKey": "REPSOL|repsol seia|ava terras de sena-quintela-seia|6270-485|seia"
