@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T14:16:15.088060+00:00",
+  "generatedAt": "2027-01-01T23:04:49.406217+00:00",
   "sourceSummary": "Dataset gerado automaticamente a partir de data/Postos.csv",
-  "dataUpdatedAt": "2027-01-01T13:35:00+00:00",
+  "dataUpdatedAt": "2027-01-01T21:45:00+00:00",
   "stats": {
     "totalStations": 416,
     "withCoordinates": 416,
@@ -1567,7 +1567,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.064,
-      "updatedAt": "2026-12-28T17:30:00+00:00",
+      "updatedAt": "2027-01-01T17:05:00+00:00",
       "lat": 40.910305,
       "lon": -7.928194,
       "sourceKey": "GALP|galp castro daire - ldl combustiveis, lda|avenida maria alcina fadista, 1156|3600-199|castro daire"
@@ -2604,7 +2604,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.109,
-      "updatedAt": "2026-12-31T09:20:00+00:00",
+      "updatedAt": "2027-01-01T15:30:00+00:00",
       "lat": 41.551823,
       "lon": -8.40931,
       "sourceKey": "GALP|galp joao xxi|avenida joao xxi|4715-034|braga"
@@ -3443,23 +3443,6 @@
       "sourceKey": "BP|bp - oeiras (cacilhas )|rua do colegio militar|2780-239|oeiras"
     },
     {
-      "id": "repsol-a-s-caia-b-elvas-7350-443",
-      "name": "A.S. CAIA B",
-      "brand": "REPSOL",
-      "district": "Portalegre",
-      "municipality": "Elvas",
-      "locality": "ELVAS",
-      "address": "IP 7/A 6 Km 4,5",
-      "postalCode": "7350-443",
-      "zone": "Alentejo",
-      "fuel": "GPL Auto",
-      "price": 1.129,
-      "updatedAt": "2026-12-31T09:25:00+00:00",
-      "lat": 38.883633333,
-      "lon": -7.048736111,
-      "sourceKey": "REPSOL|a.s. caia b|ip 7/a 6 km 4,5|7350-443|elvas"
-    },
-    {
       "id": "generico-sodimapi-lda-felgueiras-4610-750",
       "name": "Sodimapi, Lda",
       "brand": "GENÉRICO",
@@ -3494,23 +3477,6 @@
       "sourceKey": "BP|bp - meinedo|av. magneto, 980|4620-350|lousada"
     },
     {
-      "id": "repsol-e-s-pacos-de-ferreira-ii-pacos-de-ferreira-4595-144",
-      "name": "E.S. PAÇOS DE FERREIRA II",
-      "brand": "REPSOL",
-      "district": "Porto",
-      "municipality": "Paços de Ferreira",
-      "locality": "Frazão",
-      "address": "Rua Recta de Gomil, 152",
-      "postalCode": "4595-144",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.129,
-      "updatedAt": "2026-12-31T09:20:00+00:00",
-      "lat": 41.2611,
-      "lon": -8.39889,
-      "sourceKey": "REPSOL|e.s. pacos de ferreira ii|rua recta de gomil, 152|4595-144|pacos de ferreira"
-    },
-    {
       "id": "bp-bp-salgueiros-porto-4250-360",
       "name": "BP SALGUEIROS",
       "brand": "BP",
@@ -3526,40 +3492,6 @@
       "lat": 41.17346,
       "lon": -8.61664,
       "sourceKey": "BP|bp salgueiros|rua particular de monsanto, 162-192|4250-360|porto"
-    },
-    {
-      "id": "repsol-e-s-valongo-valongo-4440-000",
-      "name": "E.S. VALONGO",
-      "brand": "REPSOL",
-      "district": "Porto",
-      "municipality": "Valongo",
-      "locality": "Valongo",
-      "address": "Rua Fonsecas Dias nº 291",
-      "postalCode": "4440-000",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.129,
-      "updatedAt": "2026-12-31T09:20:00+00:00",
-      "lat": 41.1857638888889,
-      "lon": -8.48685555555556,
-      "sourceKey": "REPSOL|e.s. valongo|rua fonsecas dias no 291|4440-000|valongo"
-    },
-    {
-      "id": "repsol-e-s-abrantes-abrantes-2200-484",
-      "name": "E.S. ABRANTES",
-      "brand": "REPSOL",
-      "district": "Santarém",
-      "municipality": "Abrantes",
-      "locality": "Quinta da Anadia",
-      "address": "Av. D. João I, Lote 2",
-      "postalCode": "2200-484",
-      "zone": "Lisboa e Vale do Tejo",
-      "fuel": "GPL Auto",
-      "price": 1.129,
-      "updatedAt": "2026-12-31T17:30:00+00:00",
-      "lat": 39.472076,
-      "lon": -8.195447,
-      "sourceKey": "REPSOL|e.s. abrantes|av. d. joao i, lote 2|2200-484|abrantes"
     },
     {
       "id": "galp-espertocar-lda-rio-maior-2040-000",
@@ -3845,7 +3777,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.134,
-      "updatedAt": "2026-12-31T19:40:00+00:00",
+      "updatedAt": "2027-01-01T20:45:00+00:00",
       "lat": 38.656499,
       "lon": -9.053564,
       "sourceKey": "GALP|galp barreiro|av. manuel dos santos cabanas|2835-000|barreiro"
@@ -4134,7 +4066,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.139,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-01T17:00:00+00:00",
       "lat": 38.739,
       "lon": -9.202767,
       "sourceKey": "REPSOL|es casa pia - gespost - gestao e administracao de postos de abastecimento unipessoal lda|rotunda pina manique|1500-462|lisboa"
@@ -4372,7 +4304,7 @@
       "zone": "Alentejo",
       "fuel": "GPL Auto",
       "price": 1.139,
-      "updatedAt": "2026-12-31T05:00:00+00:00",
+      "updatedAt": "2027-01-01T21:45:00+00:00",
       "lat": 38.553825,
       "lon": -7.917911,
       "sourceKey": "GALP|galp- sousa & marquez (horta das figueiras- evora)|variante ao parque industrial|7005-872|evora"
@@ -5483,6 +5415,23 @@
       "sourceKey": "BP|torres vedras|rotunda de arenes (ligacao a a8)|2560-000|torres vedras"
     },
     {
+      "id": "repsol-a-s-caia-b-elvas-7350-443",
+      "name": "A.S. CAIA B",
+      "brand": "REPSOL",
+      "district": "Portalegre",
+      "municipality": "Elvas",
+      "locality": "ELVAS",
+      "address": "IP 7/A 6 Km 4,5",
+      "postalCode": "7350-443",
+      "zone": "Alentejo",
+      "fuel": "GPL Auto",
+      "price": 1.159,
+      "updatedAt": "2027-01-01T17:05:00+00:00",
+      "lat": 38.883633333,
+      "lon": -7.048736111,
+      "sourceKey": "REPSOL|a.s. caia b|ip 7/a 6 km 4,5|7350-443|elvas"
+    },
+    {
       "id": "repsol-e-s-portalegre-portalegre-7300-069",
       "name": "E.S. PORTALEGRE",
       "brand": "REPSOL",
@@ -5619,6 +5568,23 @@
       "sourceKey": "BP|bp meixomil|av. do marco, no 197|4595-225|pacos de ferreira"
     },
     {
+      "id": "repsol-e-s-pacos-de-ferreira-ii-pacos-de-ferreira-4595-144",
+      "name": "E.S. PAÇOS DE FERREIRA II",
+      "brand": "REPSOL",
+      "district": "Porto",
+      "municipality": "Paços de Ferreira",
+      "locality": "Frazão",
+      "address": "Rua Recta de Gomil, 152",
+      "postalCode": "4595-144",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.159,
+      "updatedAt": "2027-01-01T17:10:00+00:00",
+      "lat": 41.2611,
+      "lon": -8.39889,
+      "sourceKey": "REPSOL|e.s. pacos de ferreira ii|rua recta de gomil, 152|4595-144|pacos de ferreira"
+    },
+    {
       "id": "repsol-repsol-pacos-de-ferreira-pacos-de-ferreira-4590-930",
       "name": "REPSOL Paços de Ferreira",
       "brand": "REPSOL",
@@ -5653,6 +5619,23 @@
       "sourceKey": "REPSOL|e.s. penafiel circular|bouca grande|4560-232|penafiel"
     },
     {
+      "id": "repsol-e-s-valongo-valongo-4440-000",
+      "name": "E.S. VALONGO",
+      "brand": "REPSOL",
+      "district": "Porto",
+      "municipality": "Valongo",
+      "locality": "Valongo",
+      "address": "Rua Fonsecas Dias nº 291",
+      "postalCode": "4440-000",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.159,
+      "updatedAt": "2027-01-01T17:10:00+00:00",
+      "lat": 41.1857638888889,
+      "lon": -8.48685555555556,
+      "sourceKey": "REPSOL|e.s. valongo|rua fonsecas dias no 291|4440-000|valongo"
+    },
+    {
       "id": "bp-gepoil-pac-valadares-en-109-vila-nova-de-gaia-4405-707",
       "name": "Gepoil | PAC Valadares EN 109",
       "brand": "BP",
@@ -5668,6 +5651,23 @@
       "lat": 41.0855,
       "lon": -8.63278,
       "sourceKey": "BP|gepoil | pac valadares en 109|av. combatentes ultramar portugues, 531|4405-707|vila nova de gaia"
+    },
+    {
+      "id": "repsol-e-s-abrantes-abrantes-2200-484",
+      "name": "E.S. ABRANTES",
+      "brand": "REPSOL",
+      "district": "Santarém",
+      "municipality": "Abrantes",
+      "locality": "Quinta da Anadia",
+      "address": "Av. D. João I, Lote 2",
+      "postalCode": "2200-484",
+      "zone": "Lisboa e Vale do Tejo",
+      "fuel": "GPL Auto",
+      "price": 1.159,
+      "updatedAt": "2027-01-01T21:25:00+00:00",
+      "lat": 39.472076,
+      "lon": -8.195447,
+      "sourceKey": "REPSOL|e.s. abrantes|av. d. joao i, lote 2|2200-484|abrantes"
     },
     {
       "id": "repsol-e-s-almeirim-almeirim-2080-000",
@@ -5787,23 +5787,6 @@
       "lat": 41.859408,
       "lon": -8.42645,
       "sourceKey": "BP|bp ribeirinho|rua ponte velha, n 25ribeirinho|4970-272|arcos de valdevez"
-    },
-    {
-      "id": "repsol-e-s-mangualde-mangualde-3530-000",
-      "name": "E.S. MANGUALDE",
-      "brand": "REPSOL",
-      "district": "Viseu",
-      "municipality": "Mangualde",
-      "locality": "Lavandeira",
-      "address": "IP 5",
-      "postalCode": "3530-000",
-      "zone": "Centro",
-      "fuel": "GPL Auto",
-      "price": 1.159,
-      "updatedAt": "2026-12-31T14:40:00+00:00",
-      "lat": 40.61653,
-      "lon": -7.75982,
-      "sourceKey": "REPSOL|e.s. mangualde|ip 5|3530-000|mangualde"
     },
     {
       "id": "prio-gascomb-prio-tondela-tondela-3460-016",
@@ -6042,23 +6025,6 @@
       "lat": 39.59649,
       "lon": -8.81717,
       "sourceKey": "REPSOL|e.s. porto de mos|en 243|2480-170|porto de mos"
-    },
-    {
-      "id": "repsol-e-s-marco-de-canavezes-marco-de-canaveses-4630-070",
-      "name": "E.S. MARCO DE CANAVEZES",
-      "brand": "REPSOL",
-      "district": "Porto",
-      "municipality": "Marco de Canaveses",
-      "locality": "Marco de Canavezes",
-      "address": "Av. Bombeiros Voluntários do Marco de Canavezes, 1002",
-      "postalCode": "4630-070",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.169,
-      "updatedAt": "2026-12-31T09:20:00+00:00",
-      "lat": 41.186696,
-      "lon": -8.155601,
-      "sourceKey": "REPSOL|e.s. marco de canavezes|av. bombeiros voluntarios do marco de canavezes, 1002|4630-070|marco de canaveses"
     },
     {
       "id": "repsol-repsol-gandra-rotunda-oliveiras-paredes-4585-325",
@@ -6705,6 +6671,40 @@
       "lat": 41.40636,
       "lon": -7.45023,
       "sourceKey": "REPSOL|e.s. murca|variante a en 15|5090-000|murca"
+    },
+    {
+      "id": "repsol-e-s-mangualde-mangualde-3530-000",
+      "name": "E.S. MANGUALDE",
+      "brand": "REPSOL",
+      "district": "Viseu",
+      "municipality": "Mangualde",
+      "locality": "Lavandeira",
+      "address": "IP 5",
+      "postalCode": "3530-000",
+      "zone": "Centro",
+      "fuel": "GPL Auto",
+      "price": 1.189,
+      "updatedAt": "2027-01-01T16:50:00+00:00",
+      "lat": 40.61653,
+      "lon": -7.75982,
+      "sourceKey": "REPSOL|e.s. mangualde|ip 5|3530-000|mangualde"
+    },
+    {
+      "id": "repsol-e-s-marco-de-canavezes-marco-de-canaveses-4630-070",
+      "name": "E.S. MARCO DE CANAVEZES",
+      "brand": "REPSOL",
+      "district": "Porto",
+      "municipality": "Marco de Canaveses",
+      "locality": "Marco de Canavezes",
+      "address": "Av. Bombeiros Voluntários do Marco de Canavezes, 1002",
+      "postalCode": "4630-070",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.199,
+      "updatedAt": "2027-01-01T17:05:00+00:00",
+      "lat": 41.186696,
+      "lon": -8.155601,
+      "sourceKey": "REPSOL|e.s. marco de canavezes|av. bombeiros voluntarios do marco de canavezes, 1002|4630-070|marco de canaveses"
     },
     {
       "id": "q8-q8-ourem-ourem-2435-689",
