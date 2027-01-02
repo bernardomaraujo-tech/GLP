@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T04:14:25.684924+00:00",
+  "generatedAt": "2027-01-02T12:52:42.106962+00:00",
   "sourceSummary": "Dataset gerado automaticamente a partir de data/Postos.csv",
-  "dataUpdatedAt": "2027-01-02T01:00:00+00:00",
+  "dataUpdatedAt": "2027-01-02T12:50:00+00:00",
   "stats": {
-    "totalStations": 416,
-    "withCoordinates": 416,
-    "withPrice": 416
+    "totalStations": 417,
+    "withCoordinates": 417,
+    "withPrice": 417
   },
   "stations": [
     {
@@ -774,23 +774,6 @@
       "sourceKey": "PRIO|prio gafanha da nazare - av bacalhoeiros|av. dos bacalhoeiros|3800-000|ilhavo"
     },
     {
-      "id": "prio-prio-pousada-de-saramagos-vila-nova-de-famalicao-4770-405",
-      "name": "PRIO Pousada de Saramagos",
-      "brand": "PRIO",
-      "district": "Braga",
-      "municipality": "Vila Nova de Famalicão",
-      "locality": "Pousada de Saramagos",
-      "address": "Av. Riopele 815",
-      "postalCode": "4770-405",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.029,
-      "updatedAt": "2027-01-01T12:35:00+00:00",
-      "lat": 41.42762,
-      "lon": -8.43019,
-      "sourceKey": "PRIO|prio pousada de saramagos|av. riopele 815|4770-405|vila nova de famalicao"
-    },
-    {
       "id": "auchan-auchan-coimbra-coimbra-3030-329",
       "name": "AUCHAN Coimbra",
       "brand": "AUCHAN",
@@ -1448,7 +1431,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.056,
-      "updatedAt": "2026-12-28T07:50:00+00:00",
+      "updatedAt": "2027-01-02T11:30:00+00:00",
       "lat": 39.796231,
       "lon": -8.727059,
       "sourceKey": "GALP|vmf- raposeira|rua dr. diogo almeida pais santos|2420-003|leiria"
@@ -1469,6 +1452,23 @@
       "lat": 41.44742,
       "lon": -8.341431,
       "sourceKey": "AUCHAN|auchan guimaraes|rua 25 de abril, 999 silvares|4835-400|guimaraes"
+    },
+    {
+      "id": "prio-prio-pousada-de-saramagos-vila-nova-de-famalicao-4770-405",
+      "name": "PRIO Pousada de Saramagos",
+      "brand": "PRIO",
+      "district": "Braga",
+      "municipality": "Vila Nova de Famalicão",
+      "locality": "Pousada de Saramagos",
+      "address": "Av. Riopele 815",
+      "postalCode": "4770-405",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.059,
+      "updatedAt": "2027-01-02T10:15:00+00:00",
+      "lat": 41.42762,
+      "lon": -8.43019,
+      "sourceKey": "PRIO|prio pousada de saramagos|av. riopele 815|4770-405|vila nova de famalicao"
     },
     {
       "id": "bp-bp-vizela-rotunda-vizela-4815-435",
@@ -1658,23 +1658,6 @@
       "sourceKey": "OZ ENERGIA|oz energia - feijo|rua joaquim pires jorge, no19|2810-000|almada"
     },
     {
-      "id": "leclerc-e-leclerc-santarem-santarem-2005-071",
-      "name": "E. LECLERC SANTARÉM",
-      "brand": "LECLERC",
-      "district": "Santarém",
-      "municipality": "Santarém",
-      "locality": "São Nicolau",
-      "address": "Quinta do Mergulhão",
-      "postalCode": "2005-071",
-      "zone": "Lisboa e Vale do Tejo",
-      "fuel": "GPL Auto",
-      "price": 1.077,
-      "updatedAt": "2026-12-28T12:00:00+00:00",
-      "lat": 39.246939,
-      "lon": -8.693825,
-      "sourceKey": "LECLERC|e. leclerc santarem|quinta do mergulhao|2005-071|santarem"
-    },
-    {
       "id": "lusiadagas-lusiadagas-albufeira-8200-999",
       "name": "Lusiadagás",
       "brand": "LUSIADAGÁS",
@@ -1686,10 +1669,27 @@
       "zone": "Algarve",
       "fuel": "GPL Auto",
       "price": 1.079,
-      "updatedAt": "2026-12-28T09:35:00+00:00",
+      "updatedAt": "2027-01-02T12:50:00+00:00",
       "lat": 37.10871,
       "lon": -8.231543,
       "sourceKey": "LUSIADAGÁS|lusiadagas|planeta azul - estrada de brejos, montechoro - albufeira|8200-999|albufeira"
+    },
+    {
+      "id": "intermarche-intermarche-atouguia-da-baleia-peniche-2525-553",
+      "name": "INTERMARCHÉ  Atouguia da Baleia",
+      "brand": "INTERMARCHÉ",
+      "district": "Leiria",
+      "municipality": "Peniche",
+      "locality": "Porto Lobos",
+      "address": "EN 114 KM 7,600",
+      "postalCode": "2525-553",
+      "zone": "Centro",
+      "fuel": "GPL Auto",
+      "price": 1.079,
+      "updatedAt": "2027-01-02T09:30:00+00:00",
+      "lat": 39.34556,
+      "lon": -9.34062,
+      "sourceKey": "INTERMARCHÉ|intermarche atouguia da baleia|en 114 km 7,600|2525-553|peniche"
     },
     {
       "id": "auchan-auchan-cascais-cascais-2755-318",
@@ -1822,7 +1822,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.085,
-      "updatedAt": "2026-12-28T07:15:00+00:00",
+      "updatedAt": "2027-01-02T07:10:00+00:00",
       "lat": 41.08775,
       "lon": -7.798573,
       "sourceKey": "LECLERC|e. leclerc lamego|quinta dos prados de baixo - lugar da rina|5100-196|lamego"
@@ -1945,6 +1945,23 @@
       "lat": 40.558067,
       "lon": -7.835172,
       "sourceKey": "CEPSA|moeve - nelas|est. nacional 234 km 95,6|3520-095|nelas"
+    },
+    {
+      "id": "leclerc-e-leclerc-santarem-santarem-2005-071",
+      "name": "E. LECLERC SANTARÉM",
+      "brand": "LECLERC",
+      "district": "Santarém",
+      "municipality": "Santarém",
+      "locality": "São Nicolau",
+      "address": "Quinta do Mergulhão",
+      "postalCode": "2005-071",
+      "zone": "Lisboa e Vale do Tejo",
+      "fuel": "GPL Auto",
+      "price": 1.087,
+      "updatedAt": "2027-01-02T07:30:00+00:00",
+      "lat": 39.246939,
+      "lon": -8.693825,
+      "sourceKey": "LECLERC|e. leclerc santarem|quinta do mergulhao|2005-071|santarem"
     },
     {
       "id": "q8-q8-albergaria-a-velha-albergaria-a-velha-3850-273",
@@ -2315,7 +2332,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.099,
-      "updatedAt": "2026-12-28T09:35:00+00:00",
+      "updatedAt": "2027-01-02T09:55:00+00:00",
       "lat": 39.880405,
       "lon": -8.837959,
       "sourceKey": "GALP|oliveiroil - combustiveis e lubrificantes, lda. (gui monte redondo)|estrada nacional 109 edificio 63 montijos|2425-618|leiria"
@@ -2591,23 +2608,6 @@
       "lat": 41.551823,
       "lon": -8.40931,
       "sourceKey": "GALP|galp joao xxi|avenida joao xxi|4715-034|braga"
-    },
-    {
-      "id": "repsol-e-s-creixomil-guimaraes-4835-015",
-      "name": "E.S. CREIXOMIL",
-      "brand": "REPSOL",
-      "district": "Braga",
-      "municipality": "Guimarães",
-      "locality": "Guimarães",
-      "address": "EN 206 - R JOAQUIM RIBEIRO MOURA",
-      "postalCode": "4835-015",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.109,
-      "updatedAt": "2026-12-30T00:00:00+00:00",
-      "lat": 41.43987,
-      "lon": -8.32216,
-      "sourceKey": "REPSOL|e.s. creixomil|en 206 - r joaquim ribeiro moura|4835-015|guimaraes"
     },
     {
       "id": "galp-petropostos-comercio-de-combustiveis-lda-coimbra-3000-125",
@@ -3097,7 +3097,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.119,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T11:55:00+00:00",
       "lat": 38.80345,
       "lon": -9.356381,
       "sourceKey": "REPSOL|es rot. da cavaleira - gespost - gestao e administracao de postos de abastecimento unipessoal lda|rotunda da cavaleira algueirao|2710-418|sintra"
@@ -3562,23 +3562,6 @@
       "sourceKey": "BP|v lucas lda. - pa bp corroios|en 10 km 5,9 posto bp|2855-084|seixal"
     },
     {
-      "id": "repsol-e-s-ponte-de-lima-b-ponte-de-lima-4990-120",
-      "name": "E.S. PONTE DE LIMA B",
-      "brand": "REPSOL",
-      "district": "Viana do Castelo",
-      "municipality": "Ponte de Lima",
-      "locality": "S. Gonçalo - Arcozelo",
-      "address": "EN 201 Km 0,76/0,826",
-      "postalCode": "4990-120",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.129,
-      "updatedAt": "2026-12-30T17:50:00+00:00",
-      "lat": 41.76622,
-      "lon": -8.5945,
-      "sourceKey": "REPSOL|e.s. ponte de lima b|en 201 km 0,76/0,826|4990-120|ponte de lima"
-    },
-    {
       "id": "galp-j-pimenta-filhos-lda-pa-galp-ponte-de-lima-n-s-14935-ponte-de-lima-4990-179",
       "name": "J. Pimenta & Filhos,Lda. - PA Galp Ponte de Lima N/S (14935)",
       "brand": "GALP",
@@ -3834,6 +3817,23 @@
       "sourceKey": "REPSOL|repsol - braga - piscinas ii|av. frei bartolomeu dos martires (circular)|4715-213|braga"
     },
     {
+      "id": "repsol-e-s-creixomil-guimaraes-4835-015",
+      "name": "E.S. CREIXOMIL",
+      "brand": "REPSOL",
+      "district": "Braga",
+      "municipality": "Guimarães",
+      "locality": "Guimarães",
+      "address": "EN 206 - R JOAQUIM RIBEIRO MOURA",
+      "postalCode": "4835-015",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.139,
+      "updatedAt": "2027-01-02T10:10:00+00:00",
+      "lat": 41.43987,
+      "lon": -8.32216,
+      "sourceKey": "REPSOL|e.s. creixomil|en 206 - r joaquim ribeiro moura|4835-015|guimaraes"
+    },
+    {
       "id": "repsol-e-s-taipas-guimaraes-4800-826",
       "name": "E.S. TAIPAS",
       "brand": "REPSOL",
@@ -3849,23 +3849,6 @@
       "lat": 41.494,
       "lon": -8.36231,
       "sourceKey": "REPSOL|e.s. taipas|lugar porta da igrejas. martinho de sande|4800-826|guimaraes"
-    },
-    {
-      "id": "repsol-repsol-famalicao-sul-vila-nova-de-famalicao-4760-281",
-      "name": "REPSOL Famalicao Sul",
-      "brand": "REPSOL",
-      "district": "Braga",
-      "municipality": "Vila Nova de Famalicão",
-      "locality": "Vila Nova de Famalicão",
-      "address": "Av D Afonso Henriques EN 14 km 24500 LE",
-      "postalCode": "4760-281",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.139,
-      "updatedAt": "2026-12-29T19:50:00+00:00",
-      "lat": 41.38188,
-      "lon": -8.53853,
-      "sourceKey": "REPSOL|repsol famalicao sul|av d afonso henriques en 14 km 24500 le|4760-281|vila nova de famalicao"
     },
     {
       "id": "repsol-repsol-vila-verde-vila-verde-4730-709",
@@ -3913,7 +3896,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.139,
-      "updatedAt": "2027-01-01T08:15:00+00:00",
+      "updatedAt": "2027-01-02T08:20:00+00:00",
       "lat": 40.227688,
       "lon": -8.446369,
       "sourceKey": "REPSOL|es coimbra - gespost - gestao e administracao de postos de abastecimento unipessoal lda|e n 111,1 - sta cruz (junto a academia do choupal)|3000-477|coimbra"
@@ -4032,7 +4015,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.139,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T08:05:00+00:00",
       "lat": 38.69204,
       "lon": -9.34819,
       "sourceKey": "REPSOL|e.s. parede|av. maristas|2775-000|cascais"
@@ -4049,7 +4032,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.139,
-      "updatedAt": "2027-01-01T17:00:00+00:00",
+      "updatedAt": "2027-01-02T08:05:00+00:00",
       "lat": 38.739,
       "lon": -9.202767,
       "sourceKey": "REPSOL|es casa pia - gespost - gestao e administracao de postos de abastecimento unipessoal lda|rotunda pina manique|1500-462|lisboa"
@@ -4066,7 +4049,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.139,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T08:25:00+00:00",
       "lat": 38.78333,
       "lon": -9.338441,
       "sourceKey": "REPSOL|repsol mem martins b|alto do forte rua das vagens - mem martins|2725-260|sintra"
@@ -4389,7 +4372,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.144,
-      "updatedAt": "2026-12-31T08:40:00+00:00",
+      "updatedAt": "2027-01-02T07:55:00+00:00",
       "lat": 41.279994,
       "lon": -8.082825,
       "sourceKey": "GALP|petromaranus - com. comb.,lda.|en 15 - lugar da rampa alta|4600-275|amarante"
@@ -4984,7 +4967,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.149,
-      "updatedAt": "2027-01-01T08:25:00+00:00",
+      "updatedAt": "2027-01-02T08:20:00+00:00",
       "lat": 38.763382,
       "lon": -9.140311,
       "sourceKey": "REPSOL|es 1138 - 2a circular (norte/sul) - gespost - gestao e administracao de postos de abastecimento unipessoal lda|2a circular sentido norte/sul avenida marechal craveiro lopes|1700-284|lisboa"
@@ -5001,7 +4984,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.149,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T08:10:00+00:00",
       "lat": 38.76278,
       "lon": -9.1412,
       "sourceKey": "REPSOL|es 1169 - 2a circular (sul/norte) - gespost - gestao e administracao de postos de abastecimento unipessoal lda|2a circular sentido sul/norte avenida marechal craveiro lopes|1700-284|lisboa"
@@ -5018,7 +5001,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.149,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T08:15:00+00:00",
       "lat": 38.755417,
       "lon": -9.183167,
       "sourceKey": "REPSOL|es repsol benfica b - estadio da luz|av. eusebio da silva ferreira (estadio da luz)|1500-313|lisboa"
@@ -5058,23 +5041,6 @@
       "sourceKey": "GALP|galp a.s. vila do conde (vila conde/porto)|a28 - km 12 - modivas|4485-600|vila do conde"
     },
     {
-      "id": "repsol-e-s-vila-real-abambres-vila-real-5000-261",
-      "name": "E.S. VILA REAL ABAMBRES",
-      "brand": "REPSOL",
-      "district": "Vila Real",
-      "municipality": "Vila Real",
-      "locality": "Abambres",
-      "address": "R. Gaspar Sameiro,  N 920",
-      "postalCode": "5000-261",
-      "zone": "Norte",
-      "fuel": "GPL Auto",
-      "price": 1.149,
-      "updatedAt": "2026-12-28T06:50:00+00:00",
-      "lat": 41.30531,
-      "lon": -7.72257,
-      "sourceKey": "REPSOL|e.s. vila real abambres|r. gaspar sameiro, n 920|5000-261|vila real"
-    },
-    {
       "id": "bp-bp-avanca-s-n-estarreja-3860-060",
       "name": "BP Avanca (S-N)",
       "brand": "BP",
@@ -5103,7 +5069,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2026-12-29T07:00:00+00:00",
+      "updatedAt": "2027-01-02T08:00:00+00:00",
       "lat": 40.73628,
       "lon": -8.37964,
       "sourceKey": "GENÉRICO|ferreira, silva e espirito lda|zona industrial dos padroes n.o 587|3740-295|sever do vouga"
@@ -5239,7 +5205,7 @@
       "zone": "Algarve",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T08:10:00+00:00",
       "lat": 37.150074,
       "lon": -8.539489,
       "sourceKey": "REPSOL|es portimao cardosas - gespost - gestao e administracao de postos de abastecimento unipessoal lda|poco seco - cardosas|8500-315|portimao"
@@ -5426,7 +5392,7 @@
       "zone": "Alentejo",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2027-01-01T00:00:00+00:00",
+      "updatedAt": "2027-01-02T08:55:00+00:00",
       "lat": 39.26658,
       "lon": -7.43713,
       "sourceKey": "REPSOL|e.s. portalegre|rua mestre joao serra lt. d|7300-069|portalegre"
@@ -5477,7 +5443,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2027-01-01T08:15:00+00:00",
+      "updatedAt": "2027-01-02T08:05:00+00:00",
       "lat": 41.18037,
       "lon": -8.568678,
       "sourceKey": "REPSOL|repsol rio tinto ii|rua de rebordoes n.o 297|4435-416|gondomar"
@@ -5715,7 +5681,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2027-01-01T12:50:00+00:00",
+      "updatedAt": "2027-01-02T08:20:00+00:00",
       "lat": 39.477825,
       "lon": -8.623297,
       "sourceKey": "REPSOL|repsol torres novas no a1/a23|lugar da lameira grande, videla - fig da zibreira - z.i da zibreira|2350-838|torres novas"
@@ -5732,7 +5698,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2027-01-01T08:25:00+00:00",
+      "updatedAt": "2027-01-02T08:10:00+00:00",
       "lat": 38.637806,
       "lon": -9.198797,
       "sourceKey": "REPSOL|area de servico repsol almada a33|a 33 km 2,5|2825-279|almada"
@@ -5749,7 +5715,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2027-01-01T08:05:00+00:00",
+      "updatedAt": "2027-01-02T08:10:00+00:00",
       "lat": 38.71226,
       "lon": -8.96557,
       "sourceKey": "REPSOL|e.s. montijo i|av. olivenca (circular)|2870-000|montijo"
@@ -5766,7 +5732,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.159,
-      "updatedAt": "2027-01-01T08:15:00+00:00",
+      "updatedAt": "2027-01-02T08:10:00+00:00",
       "lat": 38.633119,
       "lon": -9.149581,
       "sourceKey": "REPSOL|e.s. sta. marta corroios|av. rui gracio|2855-577|seixal"
@@ -5821,6 +5787,23 @@
       "lat": 41.859408,
       "lon": -8.42645,
       "sourceKey": "BP|bp ribeirinho|rua ponte velha, n 25ribeirinho|4970-272|arcos de valdevez"
+    },
+    {
+      "id": "repsol-e-s-ponte-de-lima-b-ponte-de-lima-4990-120",
+      "name": "E.S. PONTE DE LIMA B",
+      "brand": "REPSOL",
+      "district": "Viana do Castelo",
+      "municipality": "Ponte de Lima",
+      "locality": "S. Gonçalo - Arcozelo",
+      "address": "EN 201 Km 0,76/0,826",
+      "postalCode": "4990-120",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.159,
+      "updatedAt": "2027-01-02T08:50:00+00:00",
+      "lat": 41.76622,
+      "lon": -8.5945,
+      "sourceKey": "REPSOL|e.s. ponte de lima b|en 201 km 0,76/0,826|4990-120|ponte de lima"
     },
     {
       "id": "prio-gascomb-prio-tondela-tondela-3460-016",
@@ -5919,7 +5902,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.164,
-      "updatedAt": "2027-01-01T08:20:00+00:00",
+      "updatedAt": "2027-01-02T08:20:00+00:00",
       "lat": 40.6516,
       "lon": -8.60898,
       "sourceKey": "REPSOL|estacao de servico de aveiro rotunda|zona industrial da taboeira qta simao sul sector ii|3800-055|aveiro"
@@ -6010,6 +5993,23 @@
       "sourceKey": "GALP|galp a2 a.s. palmela (s/n)|a2 - km 31,200|2950-137|palmela"
     },
     {
+      "id": "repsol-repsol-famalicao-sul-vila-nova-de-famalicao-4760-281",
+      "name": "REPSOL Famalicao Sul",
+      "brand": "REPSOL",
+      "district": "Braga",
+      "municipality": "Vila Nova de Famalicão",
+      "locality": "Vila Nova de Famalicão",
+      "address": "Av D Afonso Henriques EN 14 km 24500 LE",
+      "postalCode": "4760-281",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.169,
+      "updatedAt": "2027-01-02T11:10:00+00:00",
+      "lat": 41.38188,
+      "lon": -8.53853,
+      "sourceKey": "REPSOL|repsol famalicao sul|av d afonso henriques en 14 km 24500 le|4760-281|vila nova de famalicao"
+    },
+    {
       "id": "repsol-e-s-guarda-mileu-guarda-6300-373",
       "name": "E.S. GUARDA - MILEU",
       "brand": "REPSOL",
@@ -6089,7 +6089,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.169,
-      "updatedAt": "2027-01-01T08:05:00+00:00",
+      "updatedAt": "2027-01-02T08:20:00+00:00",
       "lat": 38.636239,
       "lon": -9.044358,
       "sourceKey": "REPSOL|e.s. vila cha|em 510|2835-490|barreiro"
@@ -6174,7 +6174,7 @@
       "zone": "Alentejo",
       "fuel": "GPL Auto",
       "price": 1.169,
-      "updatedAt": "2027-01-01T08:15:00+00:00",
+      "updatedAt": "2027-01-02T08:20:00+00:00",
       "lat": 38.566532,
       "lon": -7.902219,
       "sourceKey": "REPSOL|es repsol evora - chafariz d'el rei|e.n. 18, largo chaf.d`el rei|7000-002|evora"
@@ -6514,7 +6514,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2027-01-02T00:10:00+00:00",
+      "updatedAt": "2027-01-02T08:15:00+00:00",
       "lat": 41.165108,
       "lon": -8.628078,
       "sourceKey": "REPSOL|es constituicao - gespost - gestao e administracao de postos de abastecimento unipessoal lda|rua da constituicao no 2570|4000-000|porto"
@@ -6633,7 +6633,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.179,
-      "updatedAt": "2027-01-02T00:40:00+00:00",
+      "updatedAt": "2027-01-02T08:15:00+00:00",
       "lat": 38.745583,
       "lon": -8.930714,
       "sourceKey": "REPSOL|es alcochete - gespost - gestao e administracao de postos de abastecimento unipessoal lda|lugar do entroncamento|2890-009|alcochete"
@@ -6654,6 +6654,23 @@
       "lat": 38.622807,
       "lon": -9.134171,
       "sourceKey": "BP|bp a2 seixal|a. e. 2 km 12 sublanco almada - fogueteiro|2840-000|seixal"
+    },
+    {
+      "id": "repsol-e-s-vila-real-abambres-vila-real-5000-261",
+      "name": "E.S. VILA REAL ABAMBRES",
+      "brand": "REPSOL",
+      "district": "Vila Real",
+      "municipality": "Vila Real",
+      "locality": "Abambres",
+      "address": "R. Gaspar Sameiro,  N 920",
+      "postalCode": "5000-261",
+      "zone": "Norte",
+      "fuel": "GPL Auto",
+      "price": 1.179,
+      "updatedAt": "2027-01-02T07:35:00+00:00",
+      "lat": 41.30531,
+      "lon": -7.72257,
+      "sourceKey": "REPSOL|e.s. vila real abambres|r. gaspar sameiro, n 920|5000-261|vila real"
     },
     {
       "id": "generico-a24-viseu-norte-viseu-3515-512",
@@ -6820,7 +6837,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:15:00+00:00",
+      "updatedAt": "2027-01-02T08:20:00+00:00",
       "lat": 40.754807,
       "lon": -8.534985,
       "sourceKey": "REPSOL|as antua a - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a1. ao km. 254 - antua|3850-909|estarreja"
@@ -6837,7 +6854,7 @@
       "zone": "Centro",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:05:00+00:00",
+      "updatedAt": "2027-01-02T08:10:00+00:00",
       "lat": 40.75632,
       "lon": -8.537286,
       "sourceKey": "REPSOL|as antua b - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a1. ao km. 255 - antua|3850-909|estarreja"
@@ -6854,7 +6871,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:25:00+00:00",
+      "updatedAt": "2027-01-02T08:25:00+00:00",
       "lat": 38.858597,
       "lon": -9.161338,
       "sourceKey": "REPSOL|e.s. crel norte b a.s.|a 9 km21 sub lanco bucelas/loures|2670-901|loures"
@@ -6871,7 +6888,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T08:10:00+00:00",
       "lat": 41.23329,
       "lon": -8.17894,
       "sourceKey": "REPSOL|as penafiel a - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a4 sub lanco penafiel-amarante km 47.5 casteloes|4560-055|penafiel"
@@ -6888,7 +6905,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:05:00+00:00",
+      "updatedAt": "2027-01-02T08:15:00+00:00",
       "lat": 41.23311,
       "lon": -8.17954,
       "sourceKey": "REPSOL|as penafiel b - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a4 sub lanco penafiel-amarante km 47.5 casteloes|4560-055|penafiel"
@@ -6905,7 +6922,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:20:00+00:00",
+      "updatedAt": "2027-01-02T08:20:00+00:00",
       "lat": 41.101135,
       "lon": -8.597706,
       "sourceKey": "REPSOL|a s gaia b - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a1 ao km 295 sul/norte|4430-129|vila nova de gaia"
@@ -6922,7 +6939,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T08:10:00+00:00",
       "lat": 41.101418,
       "lon": -8.599467,
       "sourceKey": "REPSOL|as gaia a - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a1 ao km 295 sul/norte|4430-129|vila nova de gaia"
@@ -6939,7 +6956,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:15:00+00:00",
+      "updatedAt": "2027-01-02T08:15:00+00:00",
       "lat": 38.167145,
       "lon": -8.490486,
       "sourceKey": "REPSOL|repsol a2 grandola (alg/lis)|a2 km 111 sublanco grandola sul - grandola|7570-512|grandola"
@@ -6956,7 +6973,7 @@
       "zone": "Lisboa e Vale do Tejo",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:20:00+00:00",
+      "updatedAt": "2027-01-02T08:15:00+00:00",
       "lat": 38.16753,
       "lon": -8.492921,
       "sourceKey": "REPSOL|area de servico de grandola a norte - sul|a2 km 111,0 sublanco grandola norte / grandola sul|7570-512|grandola"
@@ -6973,7 +6990,7 @@
       "zone": "Alentejo",
       "fuel": "GPL Auto",
       "price": 1.209,
-      "updatedAt": "2027-01-01T08:10:00+00:00",
+      "updatedAt": "2027-01-02T08:15:00+00:00",
       "lat": 38.62257,
       "lon": -8.57766,
       "sourceKey": "REPSOL|as v. novas norte (a) - gespost - gestao e administracao de postos de abastecimento unipessoal lda|a6 km 5,5 vendas novas|7080-011|vendas novas"
@@ -7058,7 +7075,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.238,
-      "updatedAt": "2026-12-28T10:25:00+00:00",
+      "updatedAt": "2027-01-02T10:55:00+00:00",
       "lat": 41.81918,
       "lon": -6.75501,
       "sourceKey": "GASPE|gaspe braganca|estrada vale de alvaro|5300-274|braganca"
@@ -7075,7 +7092,7 @@
       "zone": "Norte",
       "fuel": "GPL Auto",
       "price": 1.259,
-      "updatedAt": "2026-12-31T10:25:00+00:00",
+      "updatedAt": "2027-01-02T11:00:00+00:00",
       "lat": 41.445744,
       "lon": -8.400159,
       "sourceKey": "BP|bp- vermil|rua da portela no1005|4805-546|guimaraes"
